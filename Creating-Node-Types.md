@@ -1,4 +1,4 @@
-## Custom Node
+### Custom Node
 Any class deriving from `Node` is automatically registered as a node in the graph editor, and can be added via the right-click menu.
 ### Custom Node Editor
 Custom component inspectors allow you to add a lot of power and flexibility to your workflow. The same is true for node editors.
