@@ -8,6 +8,18 @@
   * Clone
   * Move To Top
   * Custom node editors
+  * HasPort
+  * GetValue
+  * GetPort
+  * GetOutputPort
+  * GetInputPort
+  * GetInputValue
+  * GetInputValues
+  * GetOutput
+  * ClearConnections
+  * OnCreateConnection
+  * AddInstancePort
+  * RemoveInstancePort
   * [Input]
   * [Output]
   * [NodeTint]
@@ -16,6 +28,7 @@
 * NodeEditor
   * OnBodyGUI
   * OnHeaderGUI
+  * [CustomNodeEditor]
 * Graph
   * AddNode
   * CloneNode
