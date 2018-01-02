@@ -35,7 +35,16 @@
 
 #### _XNodeEditor_
 
-<details><summary>NodeEditor</summary>
+<details><summary><a href="NodeEditor">NodeEditor</a></summary>
+
+  + OnNodeGUI
+  + OnHeaderGUI
+  + OnBodyGUI
+  + GetWidth
+  + GetTint
+</details>
+
+<details><summary><a href="NodeGraphEditor">NodeGraphEditor</a></summary>
 
   + OnNodeGUI
   + OnHeaderGUI
