@@ -1,5 +1,3 @@
-## `NodeGraph`
-
 Base class for all node graphs
 ```csharp
 public abstract class XNode.NodeGraph
