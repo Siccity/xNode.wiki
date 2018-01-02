@@ -1,5 +1,3 @@
-## `NodePort`
-
 ```csharp
 public class XNode.NodePort
 
