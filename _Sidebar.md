@@ -1,38 +1,38 @@
-<details open> <summary>XNode</summary>
+#### _XNode_
+<details><summary><a href="Node">Node</a></summary>
 
-+ <details> <summary>Node</summary>
-
-  + AddInstanceInput
-  + AddInstanceOutput
-  + AddInstancePort
-  + RemoveInstancePort
-  + ClearInstancePorts
-  + VerifyConnections
-  + GetOutputPort
-  + GetInputPort
-  + GetPort
-  + HasPort
-  + GetInputValue
-  + GetInputValues
-  + GetValue
-  + OnCreateConnection
-  + OnRemoveConnection
-  + ClearConnections
++ AddInstanceInput
++ AddInstanceOutput
++ AddInstancePort
++ RemoveInstancePort
++ ClearInstancePorts
++ VerifyConnections
++ GetOutputPort
++ GetInputPort
++ GetPort
++ HasPort
++ GetInputValue
++ GetInputValues
++ GetValue
++ OnCreateConnection
++ OnRemoveConnection
++ ClearConnections
 </details>
 
-+ <details> <summary>NodeGraph</summary>
+<details><summary><a href="NodeGraph">NodeGraph</a></summary>
 
-  + AddNode
-  + CopyNode
-</details></details>
++ AddNode
++ CopyNode
+</details>
 
-<details open><summary>XNodeEditor</summary>
 
-+ <details><summary>NodeEditor</summary>
+#### _XNodeEditor_
+
+<details><summary>NodeEditor</summary>
 
   + OnNodeGUI
   + OnHeaderGUI
   + OnBodyGUI
   + GetWidth
   + GetTint
-</details></details>
+</details>
