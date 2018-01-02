@@ -1,5 +1,3 @@
-## `Node`
-
 Base class for all nodes
 ```csharp
 public abstract class XNode.Node
