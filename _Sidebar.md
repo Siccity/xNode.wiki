@@ -25,6 +25,13 @@
 + CopyNode
 </details>
 
+<details><summary><a href="NodePort">NodePort</a></summary>
+
++ ClearConnections
++ Connect
++ Disconnect
+</details>
+
 
 #### _XNodeEditor_
 
