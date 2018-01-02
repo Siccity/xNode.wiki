@@ -37,18 +37,23 @@
 
 <details><summary><a href="NodeEditor">NodeEditor</a></summary>
 
-  + OnNodeGUI
-  + OnHeaderGUI
-  + OnBodyGUI
-  + GetWidth
-  + GetTint
++ OnNodeGUI
++ OnHeaderGUI
++ OnBodyGUI
++ GetWidth
++ GetTint
 </details>
 
 <details><summary><a href="NodeGraphEditor">NodeGraphEditor</a></summary>
 
-  + OnNodeGUI
-  + OnHeaderGUI
-  + OnBodyGUI
-  + GetWidth
-  + GetTint
++ GetGridTexture
++ GetNodePath
++ GetSecondaryGridTexture
++ GetTypeColor
+</details>
+
+<details><summary><a href="NodeEditorGUILayout">NodeEditorGUILayout</a></summary>
+
++ PortField
++ PropertyField
 </details>
