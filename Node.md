@@ -9,8 +9,8 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| <a href="NodeGraph">`NodeGraph`</a> | graph | Parent | 
-| `Vector2` | position | Position on the | 
+| <a href="NodeGraph">`NodeGraph`</a> | graph | Parent NodeGraph | 
+| `Vector2` | position | Position on the NodeGraph | 
 
 
 Properties
