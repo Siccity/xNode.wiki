@@ -4,7 +4,7 @@
 + <a href="Creating Node Editors">Creating Node Editors</a>
 + <a href="Creating Node Types">Creating Node Types</a>
 + <a href="Data Flow">Data Flow</a>
-+ <a href="How it works">How ti works</a>
++ <a href="How it works">How it works</a>
 </details>
 
 #### _XNode_
