@@ -1,6 +1,6 @@
  
 ```csharp
-public NodePort AddInstanceInput(Type type, string fieldName = null);
+public NodePort AddInstanceOutput(Type type, string fieldName = null);
 ```
 
 | Parameters| Summary |
@@ -18,10 +18,10 @@ using XNode;
 
 public class ExampleNode : Node{
 
-    [ContextMenu("Add instance input")]
+    [ContextMenu("Add instance output")]
     void AddPort() {
-        NodePort port = AddInstanceInput(typeof(float));
-        Debug.Log("Added new input port with name " + port.fieldName);
+        NodePort port = AddInstanceOutput(typeof(float));
+        Debug.Log("Added new output port with name " + port.fieldName);
     }
 }
 ```
