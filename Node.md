@@ -29,8 +29,8 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `NodePort` | AddInstanceInput(`Type` type, `String` fieldName = null) | Returns input port at index | 
-| `NodePort` | AddInstanceOutput(`Type` type, `String` fieldName = null) | Returns input port at index | 
+| `NodePort` | AddInstanceInput(`Type` type, `String` fieldName = null) | Add a dynamic, serialized port to this node | 
+| `NodePort` | AddInstanceOutput(`Type` type, `String` fieldName = null) | Add a dynamic, serialized port to this node | 
 | `void` | ClearConnections() | Disconnect everything from this node | 
 | `void` | ClearInstancePorts() | Removes all instance ports from the node | 
 | `Int32` | GetHashCode() |  | 
