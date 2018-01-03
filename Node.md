@@ -9,7 +9,7 @@ Fields
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `NodeGraph` | graph | Parent | 
+| <a href="NodeGraph">`NodeGraph`</a> | graph | Parent | 
 | `Vector2` | position | Position on the | 
 
 
@@ -29,16 +29,16 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `NodePort` | <a href="Node.AddInstanceInput">AddInstanceInput(`Type` type, `String` fieldName = null)</a> | Add a dynamic, serialized port to this node | 
-| `NodePort` | AddInstanceOutput(`Type` type, `String` fieldName = null) | Add a dynamic, serialized port to this node | 
+| <a href="NodePort">`NodePort`</a> | <a href="Node.AddInstanceInput">AddInstanceInput</a>(`Type` type, `String` fieldName = null) | Add a dynamic, serialized port to this node | 
+| <a href="NodePort">`NodePort`</a> | AddInstanceOutput(`Type` type, `String` fieldName = null) | Add a dynamic, serialized port to this node | 
 | `void` | ClearConnections() | Disconnect everything from this node | 
 | `void` | ClearInstancePorts() | Removes all instance ports from the node | 
 | `Int32` | GetHashCode() |  | 
-| `NodePort` | GetInputPort(`String` fieldName) | Returns input port which matches fieldName | 
+| <a href="NodePort">`NodePort`</a> | GetInputPort(`String` fieldName) | Returns input port which matches fieldName | 
 | `T` | GetInputValue(`String` fieldName, `T` fallback = null) |  | 
 | `T[]` | GetInputValues(`String` fieldName, `T[]` fallback) |  | 
-| `NodePort` | GetOutputPort(`String` fieldName) | Returns output port which matches fieldName | 
-| `NodePort` | GetPort(`String` fieldName) | Returns port which matches fieldName | 
+| <a href="NodePort">`NodePort`</a> | GetOutputPort(`String` fieldName) | Returns output port which matches fieldName | 
+| <a href="NodePort">`NodePort`</a> | GetPort(`String` fieldName) | Returns port which matches fieldName | 
 | `Object` | GetValue(`NodePort` port) | Returns a value based on requested port output. Should be overridden before used. | 
 | `Boolean` | HasPort(`String` fieldName) |  | 
 | `void` | Init() | Initialize node. Called on creation. | 
