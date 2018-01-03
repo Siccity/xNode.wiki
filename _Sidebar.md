@@ -1,35 +1,35 @@
 #### _XNode_
 <details><summary><a href="Node">Node</a></summary>
 
-+ <a href="AddInstanceInput">AddInstanceInput</a>
-+ <a href="AddInstanceOutput">AddInstanceOutput</a>
-+ <a href="AddInstancePort">AddInstancePort</a>
-+ <a href="RemoveInstancePort">RemoveInstancePort</a>
-+ <a href="ClearInstancePorts">ClearInstancePorts</a>
-+ <a href="VerifyConnections">VerifyConnections</a>
-+ <a href="GetOutputPort">GetOutputPort</a>
-+ <a href="GetInputPort">GetInputPort</a>
-+ <a href="GetPort">GetPort</a>
-+ <a href="HasPort">HasPort</a>
-+ <a href="GetInputValue">GetInputValue</a>
-+ <a href="GetInputValues">GetInputValues</a>
-+ <a href="GetValue">GetValue</a>
-+ <a href="OnCreateConnection">OnCreateConnection</a>
-+ <a href="OnRemoveConnection">OnRemoveConnection</a>
-+ <a href="ClearConnections">ClearConnections</a>
++ <a href="Node.AddInstanceInput">AddInstanceInput</a>
++ <a href="Node.AddInstanceOutput">AddInstanceOutput</a>
++ <a href="Node.AddInstancePort">AddInstancePort</a>
++ <a href="Node.RemoveInstancePort">RemoveInstancePort</a>
++ <a href="Node.ClearInstancePorts">ClearInstancePorts</a>
++ <a href="Node.VerifyConnections">VerifyConnections</a>
++ <a href="Node.GetOutputPort">GetOutputPort</a>
++ <a href="Node.GetInputPort">GetInputPort</a>
++ <a href="Node.GetPort">GetPort</a>
++ <a href="Node.HasPort">HasPort</a>
++ <a href="Node.GetInputValue">GetInputValue</a>
++ <a href="Node.GetInputValues">GetInputValues</a>
++ <a href="Node.GetValue">GetValue</a>
++ <a href="Node.OnCreateConnection">OnCreateConnection</a>
++ <a href="Node.OnRemoveConnection">OnRemoveConnection</a>
++ <a href="Node.ClearConnections">ClearConnections</a>
 </details>
 
 <details><summary><a href="NodeGraph">NodeGraph</a></summary>
 
-+ <a href="AddNode">AddNode</a>
-+ <a href="CopyNode">CopyNode</a>
++ <a href="NodeGraph.AddNode">AddNode</a>
++ <a href="NodeGraph.CopyNode">CopyNode</a>
 </details>
 
 <details><summary><a href="NodePort">NodePort</a></summary>
 
-+ <a href="ClearConnections">ClearConnections</a>
-+ <a href="Connect">Connect</a>
-+ <a href="Disconnect">Disconnect</a>
++ <a href="NodePort.ClearConnections">ClearConnections</a>
++ <a href="NodePort.Connect">Connect</a>
++ <a href="NodePort.Disconnect">Disconnect</a>
 </details>
 
 
@@ -37,23 +37,23 @@
 
 <details><summary><a href="NodeEditor">NodeEditor</a></summary>
 
-+ <a href="OnNodeGUI">OnNodeGUI</a>
-+ <a href="OnHeaderGUI">OnHeaderGUI</a>
-+ <a href="OnBodyGUI">OnBodyGUI</a>
-+ <a href="GetWidth">GetWidth</a>
-+ <a href="GetTint">GetTint</a>
++ <a href="NodeEditor.OnNodeGUI">OnNodeGUI</a>
++ <a href="NodeEditor.OnHeaderGUI">OnHeaderGUI</a>
++ <a href="NodeEditor.OnBodyGUI">OnBodyGUI</a>
++ <a href="NodeEditor.GetWidth">GetWidth</a>
++ <a href="NodeEditor.GetTint">GetTint</a>
 </details>
 
 <details><summary><a href="NodeGraphEditor">NodeGraphEditor</a></summary>
 
-+ <a href="GetGridTexture">GetGridTexture</a>
-+ <a href="GetNodePath">GetNodePath</a>
-+ <a href="GetSecondaryGridTexture">GetSecondaryGridTexture</a>
-+ <a href="GetTypeColor">GetTypeColor</a>
++ <a href="NodeGraphEditor.GetGridTexture">GetGridTexture</a>
++ <a href="NodeGraphEditor.GetNodePath">GetNodePath</a>
++ <a href="NodeGraphEditor.GetSecondaryGridTexture">GetSecondaryGridTexture</a>
++ <a href="NodeGraphEditor.GetTypeColor">GetTypeColor</a>
 </details>
 
 <details><summary><a href="NodeEditorGUILayout">NodeEditorGUILayout</a></summary>
 
-+ <a href="PortField">PortField</a>
-+ <a href="PropertyField">PropertyField</a>
++ <a href="NodeEditorGUILayout.PortField">PortField</a>
++ <a href="NodeEditorGUILayout.PropertyField">PropertyField</a>
 </details>
