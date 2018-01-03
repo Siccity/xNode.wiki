@@ -1,0 +1,1 @@
+<a href="https://github.com/Siccity/xNode/issues/new?title=Wiki issue:">Report a problem on this page</a>
