@@ -26,6 +26,7 @@
 + <a href="Node.OnCreateConnection">OnCreateConnection</a>
 + <a href="Node.OnRemoveConnection">OnRemoveConnection</a>
 + <a href="Node.ClearConnections">ClearConnections</a>
++ <a href="Node.[Input]">[Input]</a>
 </details>
 
 <details><summary><a href="NodeGraph">NodeGraph</a></summary>
