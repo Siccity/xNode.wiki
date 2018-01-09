@@ -1,4 +1,4 @@
- 
+Add a dynamic, serialized port to this node 
 ```csharp
 public NodePort AddInstanceInput(Type type, string fieldName = null);
 ```
@@ -7,8 +7,6 @@ public NodePort AddInstanceInput(Type type, string fieldName = null);
 | --- | --- |
 | type | NodePort value type. |
 | fieldName | Unique identifier used to find this NodePort. Automatically assigns a unique name if null. |
-
-Add a dynamic, serialized port to this node
 
 Instance ports are not automatically displayed on default node inspectors. To visually modify instance ports, create a custom node inspector for your node.
 
