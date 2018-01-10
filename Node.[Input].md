@@ -11,5 +11,6 @@ Assign an input port to a public or private serialized field.
 ```csharp
 public class ExampleNode : Node{
     [Input] public float a;
+    [Output] public float b;
 }
 ```
