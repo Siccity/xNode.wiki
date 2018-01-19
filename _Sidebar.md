@@ -1,4 +1,4 @@
-<details><summary><a href="Home">Home</a></summary>
+<details open><summary><a href="Home">Home</a></summary>
 
 + <a href="Getting Started">Getting started</a>
 + <a href="Creating Node Editors">Creating Node Editors</a>
@@ -42,7 +42,6 @@
 + <a href="NodePort.Connect">Connect</a>
 + <a href="NodePort.Disconnect">Disconnect</a>
 </details>
-
 
 #### _XNodeEditor_
 
