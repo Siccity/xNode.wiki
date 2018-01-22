@@ -1,16 +1,48 @@
 ## Getting Started
 
 Getting started with your own node system is quick and easy.
-Summarized, all you need is:
-- A graph class deriving from `NodeGraph` with the [CreateAssetMenu] attribute
-- Some node classes deriving from `Node`
+Summarized, a graph consists of a NodeGraph with any amount of Nodes inside.
+Both classes derive from ScriptableObject, allowing them to exist as assets inside your Project folder.
+
+## Creating a NodeGraph
+
+You need a NodeGraph before you can make any nodes. The NodeGraph is a very simple class mainly for manipulation and evaluation of the nodes inside.
+
+A simple NodeGraph script can look like this:
 
 ```csharp
-[CreateAssetMenu(menuPath = "SimpleGraph", fileName = "NewSimpleGraph")]
-public class SimpleGraph : NodeGraph {
+// SimpleGraph.cs
 
+[CreateAssetMenu]
+public class SimpleGraph : NodeGraph { }
+```
+
+The `[CreateAssetMenu]` lets you create an asset file in your Project window through `right-click > create > SimpleGraph`.
+
+Nothing else is required for the NodeGraph to work, although many methods area available to overload, giving you control over appearance as well as user experience.
+
+API reference of the NodeGraph can be found <a href="NodeGraph">Here</a>
+
+## Creating a Node
+
+Nodes are like regular ScriptableObjects, except they are editable through a NodeGraph, and let you create and access inputs and outputs. To create a node, simply derive from the `Node` class.
+
+```csharp
+// SimpleNode.cs
+
+public class SimpleNode : Node { 
+  [Input] public float a;
+  [Output] public float b;
+
+  public override object GetValue(NodePort port) {
+    if (port.fieldName == "b") return GetInputValue<float>("a", a);
+    else return null;
+  }
 }
 ```
 
-And that's it! NodeGraph derives from ScriptableObject so you will be able to right-click anywhere in your assets folder and create a graph asset. Double-click your graph to open up the editor. Your nodes should be available in the right-click context menu.
+`[Input]` and `[Output]` lets you define static ports for the node which can be connected to other node ports. The field name is cached and used to access the NodePort at any time using methods such as `NodePort GetInputPort(string fieldName)` and `T GetInputValue<T>(string fieldName, T fallback)`. These ports will only show on serialized fields.
 
+For all nodes with output ports, it is important to override `GetValue(NodePort port)`, as this will be called when using `GetInputValue`. The requested NodePort is passed and the returned data will be passed to the asking node. In this example we check if the fieldName of the requested node port is "b". If it is, we return the value of "a". Since there is only one output, such a check is largely unnecessary, as no other ports will ever be requested.
+
+API reference of the Node can be found <a href="Node">Here</a>
