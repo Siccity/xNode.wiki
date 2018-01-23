@@ -24,3 +24,8 @@ public class ExampleNode : Node{
     }
 }
 ```
+
+See also:
+<a href="Node.AddInstanceInput">AddInstanceInput</a>,
+<a href="Node.AddInstanceOutput">AddInstanceOutput</a>,
+<a href="Node.RemoveInstancePort">RemoveInstancePort</a>
