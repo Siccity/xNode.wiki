@@ -1,4 +1,4 @@
-## Store preferences specific to your node graph or project
+### Store preferences specific to your node graph or project
 
 1) Make a custom graph editor for your graph
 using XNodeEditor;
