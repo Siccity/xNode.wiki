@@ -1,4 +1,3 @@
-### Custom Node
 Any class deriving from `Node` is automatically registered as a node in the graph editor, and can be added via the right-click menu.
 A simple node with a single input and a single output can look like this:
 ```csharp
