@@ -1,8 +1,4 @@
-### Store preferences specific to your node graph or project
-
-1) Make a custom graph editor for your graph
-using XNodeEditor;
-
+### Example
 ```csharp
 [CustomNodeGraphEditor(typeof(MyGraph))]
 public class MyGraphEditor : NodeGraphEditor {
@@ -10,12 +6,12 @@ public class MyGraphEditor : NodeGraphEditor {
 }
 ```
 
-2) Add a unique EditorPrefs key to the attribute
+### Store preferences specific to your node graph or project
+1) Add a unique EditorPrefs key to the attribute
 ```csharp
 [CustomNodeGraphEditor(typeof(MyGraph), "MyGraph.Settings")]
 ```
-
-3) Overload GetDefaultPreferences(); to set default preferences
+2) Overload GetDefaultPreferences(); to set default preferences
 ```csharp
 public override NodeEditorPreferences.Settings GetDefaultPreferences() {
     return new NodeEditorPreferences.Settings() {
