@@ -1,8 +1,8 @@
 <details open><summary><a href="Home">Home</a></summary>
 
 + <a href="Getting Started">Getting started</a>
-+ <a href="Node Types">Node Types</a>
-+ <a href="Graph Types">Graph Types</a>
++ <a href="Nodes">Nodes</a>
++ <a href="Graphs">Graphs</a>
 + <a href="Node Editors">Node Editors</a>
 + <a href="Graph Editors">Graph Editors</a>
 + <a href="Data Flow">Data Flow</a>
