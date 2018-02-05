@@ -11,7 +11,7 @@ public class MyGraphEditor : NodeGraphEditor {
 ```csharp
 [CustomNodeGraphEditor(typeof(MyGraph), "MyGraph.Settings")]
 ```
-2) Overload GetDefaultPreferences(); to set default preferences
+2) Override GetDefaultPreferences(); to set default preferences
 ```csharp
 public override NodeEditorPreferences.Settings GetDefaultPreferences() {
     return new NodeEditorPreferences.Settings() {
