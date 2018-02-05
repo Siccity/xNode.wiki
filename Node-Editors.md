@@ -30,3 +30,22 @@ public class SimpleNodeEditor : NodeEditor {
 ```
 
 ![example](https://i.imgur.com/w6l0inO.png)
+
+### Change node body text color using <a href="https://docs.unity3d.com/ScriptReference/EditorStyles.html">EditorStyles</a>
+1) Cache EditorStyles.label, so our code doesn't interfere with other editors
+```csharp
+private static GUIStyle editorLabelStyle;
+
+void OnBodyGUI() {
+  if (editorLabelStyle == null) editorLabelStyle = new GUIStyle(EditorStyles.label);
+}
+```
+2) Temporarily alter EditorStyles.label while GUI is drawn
+```csharp
+void OnBodyGUI() {
+  if (editorLabelStyle == null) editorLabelStyle = new GUIStyle(EditorStyles.label);
+  EditorStyles.label.normal.textColor = Color.white;
+  base.OnBodyGUI();
+  EditorStyles.label.normal = editorLabelStyle.normal;
+}
+```
