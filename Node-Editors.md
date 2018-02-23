@@ -24,7 +24,7 @@ public class SimpleNodeEditor : NodeEditor {
         NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("a"));
         NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("b"));
         UnityEditor.EditorGUILayout.LabelField("The value is "+target.GetValue(null));
-        NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("output"));
+        NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("sum"));
     }
 }
 ```
