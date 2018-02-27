@@ -29,7 +29,7 @@ By default, the context menu path will be based upon namespace and class name. I
 * `[CreateNodeMenu("MyMathNodes/Subtraction")]`
 
 ### Colors
-Nodes types can be tinted for easier grouping and overview. To do this, simply add a [NodeColor] attribute to your node class, and supply it with either a hex color string, or 3 floats representing rgb.
+Nodes types can be tinted for easier grouping and overview. To do this, simply add a [NodeTint] attribute to your node class, and supply it with either a hex color string, or 3 floats representing rgb.
 
-* `[NodeColor("#ffaaaa")]`
-* `[NodeColor(1.0f, 0.8f, 0.8f)]`
+* `[NodeTint("#ffaaaa")]`
+* `[NodeTint(1.0f, 0.8f, 0.8f)]`
