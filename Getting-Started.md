@@ -16,8 +16,11 @@ A simple NodeGraph script can look like this:
 [CreateAssetMenu]
 public class SimpleGraph : NodeGraph { }
 ```
+_Tip: Quickly create a NodeGraph script by selecting **Assets > Create > xNode > NodeGraph C# Script**_
 
-The `[CreateAssetMenu]` lets you create an asset file in your Project window through `right-click > create > SimpleGraph`.
+The [CreateAssetMenu] lets you create an asset file in your Project window through `right-click > create > SimpleGraph`. 
+<a href="https://docs.unity3d.com/ScriptReference/CreateAssetMenuAttribute.html">More info</a>
+
 
 Nothing else is required for the NodeGraph to work, although many methods area available to overload, giving you control over appearance as well as user experience.
 
@@ -40,6 +43,7 @@ public class SimpleNode : Node {
   }
 }
 ```
+_Tip: Quickly create a Node script by selecting **Assets > Create > xNode > Node C# Script**_
 
 `[Input]` and `[Output]` lets you define static ports for the node which can be connected to other node ports. The field name is cached and used to access the NodePort at any time using methods such as `NodePort GetInputPort(string fieldName)` and `T GetInputValue<T>(string fieldName, T fallback)`. These ports will only show on serialized fields.
 
