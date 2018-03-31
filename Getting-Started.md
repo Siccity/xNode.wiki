@@ -18,7 +18,7 @@ public class SimpleGraph : NodeGraph { }
 ```
 _Tip: Quickly create a NodeGraph script by selecting **Assets > Create > xNode > NodeGraph C# Script**_
 
-The [CreateAssetMenu] lets you create an asset file in your Project window through `right-click > create > SimpleGraph`. 
+The [CreateAssetMenu] lets you create an asset file in your Project window through **Right-Click > Create > SimpleGraph**. 
 <a href="https://docs.unity3d.com/ScriptReference/CreateAssetMenuAttribute.html">More info</a>
 
 
