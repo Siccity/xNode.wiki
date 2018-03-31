@@ -1,5 +1,3 @@
-## Getting Started
-
 Getting started with your own node system is quick and easy.
 Summarized, a graph consists of a NodeGraph with any amount of Nodes inside.
 Both classes derive from ScriptableObject, allowing them to exist as assets inside your Project folder.
