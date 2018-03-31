@@ -1,4 +1,3 @@
-## Data Flow
 Choosing a good data flow is key to maximizing node performance. Depending on your use case, one of several data flow types can be applied. Note that while xNode provides convenient flow-specific methods, it does not attempt to implement flow for you.
 ### Forward
 Forward data flow updates and caches a node's output when itself or its inputs have been changed. It will then trigger its output connections to update, until an end node is reached.
