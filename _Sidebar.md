@@ -36,6 +36,7 @@
 
 + <a href="NodeGraph.AddNode">AddNode</a>
 + <a href="NodeGraph.CopyNode">CopyNode</a>
++ <a href="NodeGraph.Copy">Copy</a>
 </details>
 
 <details><summary><a href="NodePort">NodePort</a></summary>
