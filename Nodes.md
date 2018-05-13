@@ -23,10 +23,19 @@ public class SimpleNode : Node {
     }
 }
 ```
-
+### Init
+Each node calls Init on start. If you, as an example, want to modiy the name of a node on creation, you can do so by overriding Init.
+```csharp
+public void Init() {
+    name = "MyName";
+}
+```
 ### Context menu
 By default, the context menu path will be based upon namespace and class name. If you wish to change this, you can use the [CreateNodeMenu] class attribute. Simply add it to your class and supply it with your desired path.
 * `[CreateNodeMenu("MyMathNodes/Subtraction")]`
+
+Alternatively, you can hide a node from the context menu by supplying a null or empty string to the attribute.
+* `[CreateNodeMenu("")]`
 
 ### Colors
 Nodes types can be tinted for easier grouping and overview. To do this, simply add a [NodeTint] attribute to your node class, and supply it with either a hex color string, or 3 floats representing rgb.
