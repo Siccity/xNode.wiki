@@ -8,5 +8,5 @@ public virtual Node AddNode(Type type);
 | type | New Node type. |
 
 See also:
-<a href="Node.CopyNode">CopyNode</a>,
-<a href="Node.RemoveNode">RemoveNode</a>
+<a href="NodeGraph.CopyNode">CopyNode</a>,
+<a href="NodeGraph.RemoveNode">RemoveNode</a>
