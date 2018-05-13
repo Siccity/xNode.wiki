@@ -1,7 +1,6 @@
 Return input value for a specified port. Returns fallback value if no ports are connected
 ```csharp
 public T GetInputValue<T>(string fieldName, T fallback = default(T));
-public void RemoveInstancePort(NodePort port);
 ```
 
 | Parameters| Summary |
