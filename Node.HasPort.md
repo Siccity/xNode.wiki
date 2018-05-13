@@ -1,4 +1,4 @@
- 
+Returns true if port exists in node. Searches static and instance ports.
 ```csharp
 public bool HasPort(string fieldName);
 ```
@@ -7,4 +7,3 @@ public bool HasPort(string fieldName);
 | --- | --- |
 | **fieldName** | Unique NodePort identifier. |
 
-Returns true if port exists in node. Searches static and instance ports.
