@@ -8,5 +8,5 @@ public virtual void CopyNode(Node original);
 | original | Node to make a copy of |
 
 See also:
-<a href="Node.AddNode">AddNode</a>,
-<a href="Node.RemoveNode">RemoveNode</a>
+<a href="NodeGraph.AddNode">AddNode</a>,
+<a href="NodeGraph.RemoveNode">RemoveNode</a>
