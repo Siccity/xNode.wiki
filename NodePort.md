@@ -8,17 +8,16 @@ Properties
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `NodePort` | Connection | Return the first connection | 
-| `Int32` | ConnectionCount |  | 
-| `IO` | direction |  | 
-| `String` | fieldName |  | 
-| `Boolean` | IsConnected | Is this port connected to anytihng? | 
-| `Boolean` | IsDynamic |  | 
-| `Boolean` | IsInput |  | 
-| `Boolean` | IsOutput |  | 
-| `Boolean` | IsStatic |  | 
-| `Node` | node |  | 
-| `Type` | ValueType |  | 
-
+| `Int32` | ConnectionCount | Number of connections to other ports | 
+| `IO` | direction | Input or Output | 
+| `String` | fieldName | The name of the field | 
+| `Boolean` | IsConnected | Is this port connected to anything? | 
+| `Boolean` | IsDynamic | Created with <a href="Node.AddInstancePort">AddInstancePort</a>? |
+| `Boolean` | IsStatic | Created with [Input] or [Output] on a field | 
+| `Boolean` | IsInput | Input port | 
+| `Boolean` | IsOutput | Output port | 
+| `Node` | node | Node this port belongs to | 
+| `Type` | ValueType | Color comes from type | 
 
 Methods
 
