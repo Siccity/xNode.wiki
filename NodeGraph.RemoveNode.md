@@ -8,5 +8,5 @@ public void RemoveNode(Node node);
 | node| The node to remove |
 
 See also:
-<a href="Node.AddNode">AddNode</a>,
-<a href="Node.CopyNode">CopyNode</a>
+<a href="NodeGraph.AddNode">AddNode</a>,
+<a href="NodeGraph.CopyNode">CopyNode</a>
