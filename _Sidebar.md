@@ -37,6 +37,7 @@
 + <a href="NodeGraph.AddNode">AddNode</a>
 + <a href="NodeGraph.CopyNode">CopyNode</a>
 + <a href="NodeGraph.RemoveNode">RemoveNode</a>
++ <a href="NodeGraph.Clear">Clear</a>
 + <a href="NodeGraph.Copy">Copy</a>
 </details>
 
