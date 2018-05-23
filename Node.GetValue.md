@@ -1,6 +1,6 @@
 Returns a value based on requested port output. Should be overridden in all derived nodes with outputs.
 ```csharp
-public void GetValue(NodePort port);
+public override object GetValue(NodePort port);
 ```
 
 | Parameters| Summary |
