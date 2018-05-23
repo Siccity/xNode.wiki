@@ -16,7 +16,11 @@ public class MyGraphEditor : NodeGraphEditor {
 public override NodeEditorPreferences.Settings GetDefaultPreferences() {
     return new NodeEditorPreferences.Settings() {
         gridBgColor = Color.black,
-        gridLineColor = Color.white
+        gridLineColor = Color.white,
+        typeColors = new Dictionary<string, Color>() {
+            { typeof(string).PrettyName(), Color.yellow },
+            { typeof(MyType).PrettyName(), new Color(1,0.5f,0.6f) }
+        }
     };
 }
 ```
