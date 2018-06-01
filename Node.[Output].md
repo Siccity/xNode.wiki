@@ -1,10 +1,11 @@
 ```csharp
-public [Output(ShowBackingValue backingValue)];
+public [Output(ShowBackingValue backingValue, ConnectionType connectionType)];
 ```
 
 | Parameters| Summary |
 | --- | --- |
 | backingValue | When to show the field inspector associated with this NodePort. |
+| ConnectionType | Should we allow multiple connections? |
 
 Assign an output port to a public or private serialized field.
 
