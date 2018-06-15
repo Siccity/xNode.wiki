@@ -13,3 +13,6 @@ public class SimpleGraph : NodeGraph {
   }
 }
 ```
+
+### Context menu
+Graphs support the [ContextMenu] attribute. Simply add [ContextMenu] to a non-static method and it will show up when you right-click anywhere on the grid. You can read more about it [here](https://docs.unity3d.com/ScriptReference/ContextMenu.html)
