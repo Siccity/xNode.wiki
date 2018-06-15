@@ -38,7 +38,7 @@ Alternatively, you can hide a node from the context menu by supplying a null or 
 * `[CreateNodeMenu("")]`
 
 ### Context menu
-Nodes support the [ContextMenu] attribute. Simply add [ContextMenu] to a non-static method and it will show up when you right-click the node header. You can read more about it [here](https://docs.unity3d.com/ScriptReference/ContextMenu.html)
+Nodes support the [ContextMenu] attribute. Simply add [ContextMenu] to a non-static method and it will show up when you right-click the node header. Select it to execute the method. You can read more about it [here](https://docs.unity3d.com/ScriptReference/ContextMenu.html)
 
 ### Colors
 Nodes types can be tinted for easier grouping and overview. To do this, simply add a [NodeTint] attribute to your node class, and supply it with either a hex color string, or 3 floats representing rgb.
