@@ -30,12 +30,15 @@ public void Init() {
     name = "MyName";
 }
 ```
-### Context menu
+### Creation context menu
 By default, the context menu path will be based upon namespace and class name. If you wish to change this, you can use the [CreateNodeMenu] class attribute. Simply add it to your class and supply it with your desired path.
 * `[CreateNodeMenu("MyMathNodes/Subtraction")]`
 
 Alternatively, you can hide a node from the context menu by supplying a null or empty string to the attribute.
 * `[CreateNodeMenu("")]`
+
+### Context menu
+Nodes support the [ContextMenu] attribute. Simply add [ContextMenu] to a non-static method and it will show up when you right-click the node header. You can read more about it [here](https://docs.unity3d.com/ScriptReference/ContextMenu.html)
 
 ### Colors
 Nodes types can be tinted for easier grouping and overview. To do this, simply add a [NodeTint] attribute to your node class, and supply it with either a hex color string, or 3 floats representing rgb.
