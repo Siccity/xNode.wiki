@@ -45,3 +45,8 @@ Nodes types can be tinted for easier grouping and overview. To do this, simply a
 
 * `[NodeTint("#ffaaaa")]`
 * `[NodeTint(1.0f, 0.8f, 0.8f)]`
+
+### Width
+Sometimes you want a wider node for layout purposes. For this, add the [NodeWidth] attribute to your node class, and supply it with your desired width. The default width of a node is 208 pixels.
+
+* `[NodeWidth(304)]`
