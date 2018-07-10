@@ -9,3 +9,8 @@ This wiki, although under heavy development, will serve as documentation for the
 * `NodeEditor.cs` is a base class which all custom node editors must derive from.
 * `NodeGraph.cs` is a ScriptableObject containing all graph data.
 * `NodeGraphEditor.cs` is a base class which all custom graph editors must derive from.
+
+### xNode in games
+* [Call of Saregnar](https://www.patreon.com/posts/dialogue-editor-17264388)
+* [SUPERHOT: MIND CONTROL DELETE](https://steamcommunity.com/games/690040/announcements/detail/2738622771826910676)
+* [Twilight Punkster](https://twitter.com/twpunkster/status/946941983293132801)
