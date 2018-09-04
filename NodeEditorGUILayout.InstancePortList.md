@@ -1,6 +1,6 @@
 DFraw an editable list of instance ports. Port names are named as "[fieldName] [index]"
 ```csharp
-public static void InstancePortList(string fieldName, Type type, SerializedObject serializedObject, XNode.Node.ConnectionType connectionType = XNode.Node.ConnectionType.Multiple);
+public static void InstancePortList(string fieldName, Type type, SerializedObject serializedObject, NodePort.IO io, XNode.Node.ConnectionType connectionType = XNode.Node.ConnectionType.Multiple);
 ```
 
 | Parameters| Summary |
@@ -8,6 +8,7 @@ public static void InstancePortList(string fieldName, Type type, SerializedObjec
 | fieldName | Base fieldName of the instance ports. If points to the field name of a list, the list will be used as backing values. |
 | type | Instance NodePort value type. |
 | serializedObject | The serializedObject of the node. |
+| io | Whether this list creates inputs or outputs |
 | connectionType | Connection type of added instance ports |
 
 ![Example](https://i.imgur.com/V0p1ecM.png)
@@ -41,7 +42,7 @@ public class ExampleNodeEditor : NodeEditor {
         // Draw default editor first
         base.OnBodyGUI();
         // Draw list with instance ports
-        NodeEditorGUILayout.InstancePortList("choices", typeof(int), serializedObject);
+        NodeEditorGUILayout.InstancePortList("choices", typeof(int), serializedObject, NodePort.IO.Output);
     }
 }
 ```
