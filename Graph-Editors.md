@@ -6,6 +6,15 @@ public class MyGraphEditor : NodeGraphEditor {
 }
 ```
 
+### Repaint each frame
+Sometimes you may want your nodes to repaint every frame. This is achievable though spamming 'repaint me' in OnGUI
+```csharp
+public override void OnGUI() {
+    // Keep repainting the GUI of the active NodeEditorWindow
+    NodeEditorWindow.current.Repaint();
+}
+```
+
 ### Store preferences specific to your node graph or project
 1) Add a unique EditorPrefs key to the attribute
 ```csharp
