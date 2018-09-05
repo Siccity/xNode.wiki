@@ -1,4 +1,4 @@
-DFraw an editable list of instance ports. Port names are named as "[fieldName] [index]"
+Draw an editable list of instance ports. Port names are named as "[fieldName] [index]"
 ```csharp
 public static void InstancePortList(string fieldName, Type type, SerializedObject serializedObject, NodePort.IO io, XNode.Node.ConnectionType connectionType = XNode.Node.ConnectionType.Multiple);
 ```
