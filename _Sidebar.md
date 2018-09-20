@@ -70,7 +70,7 @@
 <details><summary><a href="NodeEditorGUILayout">NodeEditorGUILayout</a></summary>
 
 + <a href="NodeEditorGUILayout.PortField">PortField</a>
-+ <a href="NodeEditorGUILayout.PortPair">PortField</a>
++ <a href="NodeEditorGUILayout.PortPair">PortPair</a>
 + <a href="NodeEditorGUILayout.PropertyField">PropertyField</a>
 + <a href="NodeEditorGUILayout.InstancePortList">InstancePortList</a>
 </details>
