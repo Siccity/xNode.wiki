@@ -1,4 +1,4 @@
-/// <summary> Draws an input and an output port on the same line </summary>
+Draws an input and an output port on the same line
 ```csharp
 public static void PortPair(NodePort input, NodePort output);
 ```
