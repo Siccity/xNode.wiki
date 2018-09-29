@@ -9,6 +9,6 @@ Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `Texture2D` | GetGridTexture() |  | 
-| `String` | GetNodePath(`Type` type) |  | 
+| `String` | GetNodeMenuName(`Type` type) |  | 
 | `Texture2D` | GetSecondaryGridTexture() |  | 
 | `Color` | GetTypeColor(`Type` type) |  | 
