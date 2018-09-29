@@ -62,7 +62,6 @@
 <details><summary><a href="NodeGraphEditor">NodeGraphEditor</a></summary>
 
 + <a href="NodeGraphEditor.GetGridTexture">GetGridTexture</a>
-+ <a href="NodeGraphEditor.GetNodePath">GetNodePath</a>
 + <a href="NodeGraphEditor.GetSecondaryGridTexture">GetSecondaryGridTexture</a>
 + <a href="NodeGraphEditor.GetTypeColor">GetTypeColor</a>
 </details>
