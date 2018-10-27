@@ -52,11 +52,11 @@
 
 <details><summary><a href="NodeEditor">NodeEditor</a></summary>
 
-+ <a href="NodeEditor.OnNodeGUI">OnNodeGUI</a>
 + <a href="NodeEditor.OnHeaderGUI">OnHeaderGUI</a>
 + <a href="NodeEditor.OnBodyGUI">OnBodyGUI</a>
 + <a href="NodeEditor.GetWidth">GetWidth</a>
 + <a href="NodeEditor.GetTint">GetTint</a>
++ <a href="NodeEditor.GetBodyStyle">GetBodyStyle</a>
 </details>
 
 <details><summary><a href="NodeGraphEditor">NodeGraphEditor</a></summary>
