@@ -41,7 +41,7 @@ Methods
 | `Object` | <a href="Node.GetValue">GetValue</a>(`NodePort` port) | Returns a value based on requested port output. Should be overridden before used. | 
 | `Boolean` | <a href="Node.HasPort">HasPort</a>(`String` fieldName) |  | 
 | `void` | <a href="Node.Init">Init</a>() | Initialize node. Called on creation. | 
-| `void` | <a href="Node.OnCreateConnection">OnCreateConnection</a>(`NodePort` from, `NodePort` to) | Called after a connection between two s is created | 
+| `void` | <a href="Node.OnCreateConnection">OnCreateConnection</a>(`NodePort` from, `NodePort` to) | Called after a connection between two ports is created | 
 | `void` | <a href="Node.OnRemoveConnection">OnRemoveConnection</a>(`NodePort` port) | Called after a connection is removed from this port | 
 | `void` | <a href="Node.RemoveInstancePort">RemoveInstancePort</a>(`String` fieldName) | Remove an instance port from the node | 
 | `void` | <a href="Node.RemoveInstancePort">RemoveInstancePort</a>(`NodePort` port) | Remove an instance port from the node | 
