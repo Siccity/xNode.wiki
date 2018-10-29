@@ -1,3 +1,4 @@
+Base class to derive custom Node editors from. Use this to create your own custom inspectors and editors for your nodes.
 ```csharp
 public class XNodeEditor.NodeEditor
     : NodeEditorBase<NodeEditor, CustomNodeEditorAttribute, Node>
