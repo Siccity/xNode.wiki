@@ -5,15 +5,15 @@ public abstract class XNode.Node
 
 ```
 
-Fields
+<details><summary>Fields</summary>
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | <a href="NodeGraph">`NodeGraph`</a> | graph | Parent NodeGraph | 
 | `Vector2` | position | Position on the NodeGraph | 
+</details>
 
-
-Properties
+<details><summary>Properties</summary>
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -23,9 +23,9 @@ Properties
 | `IEnumerable<NodePort>` | InstancePorts | Iterate over all instane ports on this node. | 
 | `IEnumerable<NodePort>` | Outputs | Iterate over all outputs on this node. | 
 | `IEnumerable<NodePort>` | Ports | Iterate over all ports on this node. | 
+</details>
 
-
-Methods
+<details><summary>Methods</summary>
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -46,3 +46,4 @@ Methods
 | `void` | <a href="Node.RemoveInstancePort">RemoveInstancePort</a>(`String` fieldName) | Remove an instance port from the node | 
 | `void` | <a href="Node.RemoveInstancePort">RemoveInstancePort</a>(`NodePort` port) | Remove an instance port from the node | 
 | `void` | <a href="Node.VerifyConnections">VerifyConnections</a>() | Checks all connections for invalid references, and removes them. | 
+</details>
