@@ -1,7 +1,5 @@
 ```csharp
 public [Input(ShowBackingValue backingValue, ConnectionType connectionType, bool instancePortList = false)];
-```
-```csharp
 public [Output(ShowBackingValue backingValue, ConnectionType connectionType, bool instancePortList = false)];
 ```
 
