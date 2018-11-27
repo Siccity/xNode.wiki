@@ -19,8 +19,7 @@ _Tip: Quickly create a NodeGraph script by selecting **Assets > Create > xNode >
 The [CreateAssetMenu] lets you create an asset file in your Project window through **Right-Click > Create > SimpleGraph**. 
 <a href="https://docs.unity3d.com/ScriptReference/CreateAssetMenuAttribute.html">More info</a>
 
-
-Nothing else is required for the NodeGraph to work, although many methods area available to overload, giving you control over appearance as well as user experience.
+Nothing else is required for the NodeGraph to work, simply open your node graph by double-clicking on the asset. Many methods are available to overload, giving you control over appearance as well as user experience.
 
 API reference of the NodeGraph can be found <a href="NodeGraph">Here</a>
 
