@@ -15,3 +15,6 @@ This wiki, although under heavy development, will serve as documentation for the
 * [Call of Saregnar](https://www.patreon.com/posts/dialogue-editor-17264388)
 * [SUPERHOT: MIND CONTROL DELETE](https://steamcommunity.com/games/690040/announcements/detail/2738622771826910676)
 * [Twilight Punkster](https://twitter.com/twpunkster/status/946941983293132801)
+
+### xNode in plugins
+* [CyanCode/Procedural Terrain Generator](https://github.com/CyanCode/Procedural-Terrain-Generator)
