@@ -27,19 +27,13 @@ This will transform the field into a reorderable list of ports with add and remo
 
 ### Customize instance port lists
 
-You may want to customize the way the list is drawn. You can do this by modifying the list delegates after the list is created, by hooking into `NodeEditorGUILayout.onCreateReorderableList`.
+You may want to customize the way the list is drawn. You can do this by modifying the list delegates after the list is created, by manually drawing the list in a custom NodeEditor with the method `NodeEditorGUILayout.InstancePortList` which takes an `Action<ReorderableList> onCreation` parameter
 
 ```csharp
 public class MyNodeEditor : NodeEditor {
     public override void OnBodyGUI() {
-        // Add our delegate to catch new reorderable lists while our GUI is drawing
-        NodeEditorGUILayout.onCreateReorderableList += OnCreateReorderableList;
-
         // Draw GUI
-        base.OnBodyGUI():
-
-        // Remove delegate again. We don't want to catch from other nodes
-        NodeEditorGUILayout.onCreateReorderableList -= OnCreateReorderableList;
+        NodeEditorGUILayout.InstancePortList("myFloatList", typeof(float), serializedObject, NodePort.IO.Input, Node.ConnectionType.Override, OnCreateReorderableList);
     }
 
     void OnCreateReorderableList(ReorderableList list) {
