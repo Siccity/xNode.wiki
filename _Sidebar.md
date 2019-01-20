@@ -7,6 +7,7 @@
 + <a href="Graph Editors">Graph Editors</a>
 + <a href="Data Flow">Data Flow</a>
 + <a href="How it works">How it works</a>
++ <a href="InstancePortLists">InstancePortLists</a>
 </details>
 
 #### _XNode_
