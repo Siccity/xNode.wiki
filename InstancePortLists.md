@@ -16,6 +16,7 @@ Ports created by InstancePortList are named in the pattern `[fieldName][space][i
 ### Customize instance port lists
 You may want to customize the way the list is drawn. You can do this by modifying the list delegates after the list is created, by manually drawing the list in a custom NodeEditor with the method NodeEditorGUILayout.InstancePortList which takes an Action<ReorderableList> onCreation parameter
 
+```csharp
 public class MyNodeEditor : NodeEditor {
     public override void OnBodyGUI() {
         // Draw GUI
@@ -30,3 +31,4 @@ public class MyNodeEditor : NodeEditor {
         };
     }
 }
+```
