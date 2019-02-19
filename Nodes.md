@@ -6,6 +6,8 @@ public class SimpleNode : Node {
     [Output] public float result;
 }
 ```
+You can turn any serialized type into an input or output by adding the appropriate [attribute](https://github.com/Siccity/xNode/wiki/Node.%5BInput-Output%5D).
+
 When another node asks for the output of this node, the method `object GetValue(NodePort port);` is called. You need to override it in order to have your node return something sensible. In this example, we will just return the input value.
 ```csharp
 // Returns value + 1
