@@ -3,7 +3,7 @@ An instance port (also known as a dynamic port) is a special kind of [port](Port
 
 ## Why?
 The reasons for using instance ports may vary. 
-You might want to show a port which has the type of a class Unity doesn't serialize. Instance ports can be of any type.
+You might want to show a port which has the type of a class Unity doesn't serialize. Dynamic ports can be of any type.
 You might want to be able to add and remove ports dynamically. InstancePortList can help you with this.
 Instance ports also do not require a serializable field to be present in the script.
 
