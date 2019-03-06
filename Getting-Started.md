@@ -5,12 +5,13 @@ Both classes derive from ScriptableObject, allowing them to exist as assets insi
 ## Core Concepts
 
 * <a href="NodeGraphs">NodeGraph</a>
-* <a href="InstancePorts">Node</a>
-* NodePort
-* Connection
+* <a href="Nodes">Node</a>
+* <a href="NodePorts">NodePort</a>
+* <a href="Connections">Connection</a>
 * <a href="InstancePorts">InstancePort</a>
-* NodeEditor
-* NodeGraphEditor
+* <a href="NodeEditors">NodeEditor</a>
+* <a href="NodeGraphEditor">NodeGraphEditor</a>
+
 ## Creating a NodeGraph
 
 You need a NodeGraph before you can make any nodes. The NodeGraph is a very simple class mainly for manipulation and evaluation of the nodes inside.
