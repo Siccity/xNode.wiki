@@ -2,7 +2,10 @@
 class NodeGraph : ScriptableObject
 ```
 
-Your NodeGraph's main purpose is containing your nodes.
+## What?
+Every xNode project starts with the creation of a graph. The graph contains a list of [nodes](Nodes).
+
+## How?
 Nodes are accessible through the `nodes` variable, and looping through it is your main entrance point to your graph.
 
 ```csharp
