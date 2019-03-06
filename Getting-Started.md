@@ -2,6 +2,15 @@ Getting started with your own node system is quick and easy.
 Summarized, a graph consists of a NodeGraph with any amount of Nodes inside.
 Both classes derive from ScriptableObject, allowing them to exist as assets inside your Project folder.
 
+## Core Concepts
+
+* <a href="NodeGraphs">NodeGraph</a>
+* <a href="InstancePorts">Node</a>
+* NodePort
+* Connection
+* <a href="InstancePorts">InstancePort</a>
+* NodeEditor
+* NodeGraphEditor
 ## Creating a NodeGraph
 
 You need a NodeGraph before you can make any nodes. The NodeGraph is a very simple class mainly for manipulation and evaluation of the nodes inside.
