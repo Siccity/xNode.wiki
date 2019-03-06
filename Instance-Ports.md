@@ -1,3 +1,7 @@
+```csharp
+class NodePort
+```
+
 ## What?
 An instance port (also known as a dynamic port) is a special kind of [port](Ports). They are used for the same things as a static port, but the difference is they can be added and removed from a node freely during edit- and run-time.
 
