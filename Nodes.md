@@ -1,4 +1,7 @@
-Any class deriving from `Node` is automatically registered as a node in the graph editor, and can be added via the right-click menu.
+## What?
+A Node is a base class that all your node types must derive from. The node is automatically added to the default graph context menu. The Node class provides access to the node's NodePorts, and its parent NodeGraph.
+
+## How?
 A simple node with a single input and a single output can look like this:
 ```csharp
 public class SimpleNode : Node {
