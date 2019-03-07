@@ -19,6 +19,7 @@ public class SimpleNode : Node {
 ```
 You can turn any serialized type into an input or output by adding the appropriate [attribute](https://github.com/Siccity/xNode/wiki/Node.%5BInput-Output%5D).
 
+## Inputs and Outputs
 When another node asks for the output of this node, the method `object GetValue(NodePort port);` is called. You need to override it in order to have your node return something sensible. In this example, we will just return the input value.
 ```csharp
 // Returns value + 1
@@ -36,30 +37,31 @@ public class SimpleNode : Node {
     }
 }
 ```
-### Init
+
+## Init
 Each node calls Init on start. If you, as an example, want to modiy the name of a node on creation, you can do so by overriding Init.
 ```csharp
 public void Init() {
     name = "MyName";
 }
 ```
-### Creation context menu
+## Creation context menu
 By default, the context menu path will be based upon namespace and class name. If you wish to change this, you can use the [CreateNodeMenu] class attribute. Simply add it to your class and supply it with your desired path.
 * `[CreateNodeMenu("MyMathNodes/Subtraction")]`
 
 Alternatively, you can hide a node from the context menu by supplying a null or empty string to the attribute.
 * `[CreateNodeMenu("")]`
 
-### Context menu
+## Context menu
 Nodes support the [ContextMenu] attribute. Simply add [ContextMenu] to a non-static method and it will show up when you right-click the node header. Select it to execute the method. You can read more about it [here](https://docs.unity3d.com/ScriptReference/ContextMenu.html)
 
-### Colors
+## Colors
 Nodes types can be tinted for easier grouping and overview. To do this, simply add a [NodeTint] attribute to your node class, and supply it with either a hex color string, or 3 floats representing rgb.
 
 * `[NodeTint("#ffaaaa")]`
 * `[NodeTint(1.0f, 0.8f, 0.8f)]`
 
-### Width
+## Width
 Sometimes you want a wider node for layout purposes. For this, add the [NodeWidth] attribute to your node class, and supply it with your desired width. The default width of a node is 208 pixels.
 
 * `[NodeWidth(304)]`
