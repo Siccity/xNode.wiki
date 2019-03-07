@@ -1,3 +1,7 @@
+```csharp
+class NodeEditor : NodeEditorBase
+```
+
 ### Custom Node Editor
 Creating custom node editors is very similar to creating custom inspectors for other classes.
 
