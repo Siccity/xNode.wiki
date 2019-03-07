@@ -3,7 +3,7 @@ class Node : ScriptableObject
 ```
 
 ## What?
-Nodes are the building blocks of xNode. Through the Node class you.can access the node's [ports](Ports), and its parent [graph](Graphs).
+Nodes are the building blocks of xNode. Through the Node class you can access the node's [ports](Ports), and its parent [graph](Graphs).
 
 You can customize the look of your nodes through a [node editor](Node-Editors)
 
