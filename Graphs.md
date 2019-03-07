@@ -5,6 +5,8 @@ class NodeGraph : ScriptableObject
 ## What?
 Every xNode project starts with the creation of a graph. The graph contains a list of [nodes](Nodes), and what you decide to do with those nodes is up to you.
 
+You can customize the look of your graphs through a [graph editor](GraphEditors)
+
 ## Why?
 Your graph should act as the topmost entry point for your nodes. Depending on your needs, you can implement methods such as GetFirstNode, GetRootNode, GetResult, UpdateAI etc. inside your graph. It can also be used to contain variables that all your nodes rely on, perhaps a *currentNode* field for a state machine.
 
