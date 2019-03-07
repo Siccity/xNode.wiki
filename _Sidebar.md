@@ -1,18 +1,13 @@
-<details open><summary><a href="Home">Home</a></summary>
-
-+ <a href="Getting Started">Getting started</a>
-+ <a href="Graphs">Graphs</a>
-+ <a href="Nodes">Nodes</a>
-+ <a href="Ports">Ports</a>
-+ <a href="Dynamic Ports">Dynamic Ports</a>
-+ <a href="InstancePortLists">InstancePortLists</a>
-+ <a href="Node Editors">Node Editors</a>
-+ <a href="Graph Editors">Graph Editors</a>
-+ <a href="Data Flow">Data Flow</a>
-+ <a href="How it works">How it works</a>
-
-</details>
-
+* [Getting started](Getting-Started)
+* [Graphs](Graphs)
+* [Nodes](Nodes)
+* [Ports](Ports)
+* [Dynamic Ports](Dynamic-Ports)
+* [InstancePortLists](InstancePortLists)
+* [Node Editors](Node-Editors)
+* [Graph Editors](Graph-Editors)
+* [Data Flow](Data-Flow)
+* [How it works](How-It-Works)
 
 <details><summary>Outdated API reference</summary>
 <details><summary><a href="Node">Node</a></summary>
