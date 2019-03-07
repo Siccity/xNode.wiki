@@ -1,16 +1,17 @@
 Getting started with your own node system is quick and easy.
-Summarized, a graph consists of a NodeGraph with any amount of Nodes inside.
-Both classes derive from ScriptableObject, allowing them to exist as assets inside your Project folder.
+Summarized, a graph class derives from NodeGraph, and node derive from Node.
+The graph contains a list of nodes, and nodes provide access to their ports and their connected nodes.
+What you do with these nodes, their connections, and whatnot, is up to your implementation.
 
-## Core Concepts
+Both graphs and nodes derive from ScriptableObject, allowing them to exist as assets inside your Project folder.
 
-* <a href="NodeGraphs">NodeGraph</a>
-* <a href="Nodes">Node</a>
-* <a href="NodePorts">NodePort</a>
-* <a href="Connections">Connection</a>
-* <a href="InstancePorts">InstancePort</a>
-* <a href="NodeEditors">NodeEditor</a>
-* <a href="NodeGraphEditor">NodeGraphEditor</a>
+## Core concepts
+
+You need to get familiar with the following concepts:
+
+* [Graphs](Graphs)
+* [Nodes](Nodes)
+* [Ports](Ports)
 
 ## Creating a NodeGraph
 
