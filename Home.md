@@ -1,13 +1,15 @@
 Welcome to the xNode wiki!
 This wiki, although under heavy development, will serve as documentation for the plugin.
 
+For API I recommend looking through the [source code](https://github.com/Siccity/xNode/tree/master/Scripts), or exploring classes through IntelliSense, as most code is thoroughly commented.  API will not be documented on the wiki, for reasons explained [here](API).
+
 ### Quick overview
 * xNode *is* a framework for node-base behaviour trees
 * xNode is *not* a visual scripting tool
 
 * `Node.cs` is a base class which all node types must derive from.
 * `NodeEditor.cs` is a base class which all custom node editors must derive from.
-* `NodeGraph.cs` is a ScriptableObject containing all graph data.
+* `NodeGraph.cs` is a base class which all graph types must derive from.
 * `NodeGraphEditor.cs` is a base class which all custom graph editors must derive from.
 
 ### xNode in games
