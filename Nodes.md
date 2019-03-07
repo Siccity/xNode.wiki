@@ -5,7 +5,7 @@ class Node : ScriptableObject
 ## What?
 Nodes are the building blocks of xNode. The Node class provides access to the node's [ports](Ports), and its parent [graph](Graphs).
 
-You can customize the look of your nodes through a [node editor](NodeEditors)
+You can customize the look of your nodes through a [node editor](Node-Editors)
 
 ## How?
 Any class that derives from Node is a valid node, and is automatically added to the default graph context menu.
