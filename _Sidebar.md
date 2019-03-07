@@ -3,6 +3,8 @@
 + <a href="Getting Started">Getting started</a>
 + <a href="Nodes">Nodes</a>
 + <a href="Graphs">Graphs</a>
++ <a href="Ports">Ports</a>
++ <a href="Dynamic Ports">Dynamic Ports</a>
 + <a href="Node Editors">Node Editors</a>
 + <a href="Graph Editors">Graph Editors</a>
 + <a href="Data Flow">Data Flow</a>
