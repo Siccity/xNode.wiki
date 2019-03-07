@@ -8,4 +8,4 @@ Ports are the gates to communication between nodes. They can be either an input 
 ## How?
 Ports can be added by adding either an [Input] or an [Output] attribute to serialized variable. General rule of thumb is; if Unity can serialize it, it can be a port. 
 
-You might want to dynamically add and remove ports. Read more about [instance ports](Instance-Ports).
+You might want to dynamically add and remove ports. Read more about [instance ports](Dynamic-Ports).
