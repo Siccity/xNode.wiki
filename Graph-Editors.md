@@ -1,3 +1,7 @@
+```csharp
+class NodeGraph : NodeEditorBase
+```
+
 ### Example
 ```csharp
 [CustomNodeGraphEditor(typeof(MyGraph))]
