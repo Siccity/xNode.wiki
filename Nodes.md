@@ -22,7 +22,7 @@ You can turn any serialized type into an input or output by adding the appropria
 ## Inputs and Outputs
 Any serialized field on the node can be registered as either an input or an output by adding an [Input] or [Output] attribute.
 
-Read more about which fields Unity can serialized [here](https://docs.unity3d.com/Manual/script-Serialization.html#Serialization-Rules).
+Read more about which fields Unity can serialize [here](https://docs.unity3d.com/Manual/script-Serialization.html#Serialization-Rules).
 
 Read more about ports [here](Ports).
 
