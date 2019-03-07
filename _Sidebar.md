@@ -13,7 +13,7 @@
 
 </details>
 
-#### _XNode_
+<details><summary>Outdated API reference</summary>
 <details><summary><a href="Node">Node</a></summary>
 
 + <a href="Node.AddInstanceInput">AddInstanceInput</a>
@@ -52,8 +52,6 @@
 + <a href="NodePort.Disconnect">Disconnect</a>
 </details>
 
-#### _XNodeEditor_
-
 <details><summary><a href="NodeEditor">NodeEditor</a></summary>
 
 + <a href="NodeEditor.OnHeaderGUI">OnHeaderGUI</a>
@@ -76,4 +74,5 @@
 + <a href="NodeEditorGUILayout.PortPair">PortPair</a>
 + <a href="NodeEditorGUILayout.PropertyField">PropertyField</a>
 + <a href="NodeEditorGUILayout.InstancePortList">InstancePortList</a>
+</details>
 </details>
