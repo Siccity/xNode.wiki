@@ -20,3 +20,6 @@ For API I recommend looking through the [source code](https://github.com/Siccity
 
 ### xNode in plugins
 * [CyanCode/Procedural Terrain Generator](https://github.com/CyanCode/Procedural-Terrain-Generator)
+
+### User snippets
+* [Link](https://github.com/Siccity/xNode/issues?utf8=%E2%9C%93&q=label%3A%22user+snippet%22+)
