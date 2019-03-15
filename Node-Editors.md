@@ -25,10 +25,16 @@ public class SimpleNode : Node{
 [CustomNodeEditor(typeof(SimpleNode))]
 public class SimpleNodeEditor : NodeEditor {
     public override void OnBodyGUI() {
+        // Update serialized object's representation
+        serializedObject.Update();
+
         NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("a"));
         NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("b"));
         UnityEditor.EditorGUILayout.LabelField("The value is "+target.GetValue(null));
         NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("sum"));
+
+        // Apply property modifications
+        serializedObject.ApplyModifiedProperties();
     }
 }
 ```
