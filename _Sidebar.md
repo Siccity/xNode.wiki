@@ -8,6 +8,7 @@
 * [Graph Editors](Graph-Editors)
 
 <details><summary>Old documentation</summary>
+
 * [Data Flow](Data-Flow)
 * [How it works](How-It-Works)
 
