@@ -45,9 +45,9 @@ public class SimpleNode : Node {
 ```
 
 ## Init
-Each node calls Init on start. If you, as an example, want to modiy the name of a node on creation, you can do so by overriding Init.
+Init is called in the OnEnable phase, which means it is called whenever the node is loaded.
 ```csharp
-public void Init() {
+protected override void Init() {
     name = "MyName";
 }
 ```
