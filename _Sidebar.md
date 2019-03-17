@@ -6,10 +6,11 @@
 * [InstancePortLists](InstancePortLists)
 * [Node Editors](Node-Editors)
 * [Graph Editors](Graph-Editors)
+
+<details><summary>Old documentation</summary>
 * [Data Flow](Data-Flow)
 * [How it works](How-It-Works)
 
-<details><summary>Outdated API reference</summary>
 <details><summary><a href="Node">Node</a></summary>
 
 + <a href="Node.AddInstanceInput">AddInstanceInput</a>
