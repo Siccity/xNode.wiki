@@ -32,7 +32,7 @@ The [CreateAssetMenu] lets you create an asset file in your Project window throu
 
 Nothing else is required for the NodeGraph to work, simply open your node graph by double-clicking on the asset. Many methods are available to overload, giving you control over appearance as well as user experience.
 
-<details><summary><i>Why can't i just access xNode from the Window menu?</i></summary>
+<details><summary><i>Why can't I just access xNode from the Window menu?</i></summary>
 
 > xNode is built as a framework. A plugin developer might not be interested in his plugin existing under Window>xNode, and he wouldn't be able to remove it without modifying the xNode core. If you want the shortcut you can add it yourself 
  through any editor script https://docs.unity3d.com/ScriptReference/MenuItem.html
