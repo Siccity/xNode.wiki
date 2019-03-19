@@ -66,8 +66,8 @@ For all nodes with output ports, it is important to override `GetValue(NodePort 
 Homing the view means automatically snapping your view to your nodes
 </details>
 
-<details><summary>Double click a node to center it</summary>
-You need to click the header for this to work
+<details><summary>Double click a node header to center it</summary>
+Does exactly what it says on the tin. It would look silly to have just <i>one</i> tip without a drop-down description, wouldn't it?
 </details>
 
 <details><summary>Right-click while dragging a connection to place a reroute point</summary>
