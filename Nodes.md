@@ -51,23 +51,33 @@ protected override void Init() {
     name = "MyName";
 }
 ```
-## Creation context menu
+## Tips
+<details><summary>Customize creation menu path with [CreateNodeMenu]</summary>
+
 By default, the context menu path will be based upon namespace and class name. If you wish to change this, you can use the [CreateNodeMenu] class attribute. Simply add it to your class and supply it with your desired path.
 * `[CreateNodeMenu("MyMathNodes/Subtraction")]`
 
 Alternatively, you can hide a node from the context menu by supplying a null or empty string to the attribute.
 * `[CreateNodeMenu("")]`
 
-## Context menu
-Nodes support the [ContextMenu] attribute. Simply add [ContextMenu] to a non-static method and it will show up when you right-click the node header. Select it to execute the method. You can read more about it [here](https://docs.unity3d.com/ScriptReference/ContextMenu.html)
-
-## Colors
+For more control over node menu path, refer to [node editors](Node-Editors)
+</details>
+<details><summary>Set node color tint [NodeTint]</summary>
 Nodes types can be tinted for easier grouping and overview. To do this, simply add a [NodeTint] attribute to your node class, and supply it with either a hex color string, or 3 floats representing rgb.
 
 * `[NodeTint("#ffaaaa")]`
 * `[NodeTint(1.0f, 0.8f, 0.8f)]`
 
-## Width
+For more control over node tint, refer to [node editors](Node-Editors)
+</details>
+
+<details><summary>Set node width [NodeWidth]</summary>
 Sometimes you want a wider node for layout purposes. For this, add the [NodeWidth] attribute to your node class, and supply it with your desired width. The default width of a node is 208 pixels.
 
 * `[NodeWidth(304)]`
+For more control over node width, refer to [node editors](Node-Editors)
+</details>
+
+<details><summary>Nodes support [ContextMenu]</summary>
+Nodes support the `[ContextMenu]` attribute. Simply add `[ContextMenu]` to a non-static method and it will show up when you right-click the node header. Select it to execute the method. You can read more about it [here](https://docs.unity3d.com/ScriptReference/ContextMenu.html)
+</details>
