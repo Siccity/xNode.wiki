@@ -62,6 +62,14 @@ _Tip: Quickly create a Node script by selecting **Assets > Create > xNode > Node
 For all nodes with output ports, it is important to override `GetValue(NodePort port)`, as this will be called when using `GetInputValue`. The requested NodePort is passed and the returned data will be passed to the asking node. In this example we check if the fieldName of the requested node port is "b". If it is, we return the value of "a". Since there is only one output, such a check is largely unnecessary, as no other ports will ever be requested.
 
 ## Tips
+<details><summary>Press F to home view</summary>
+Homing the view means automatically snapping your view to your nodes
+</details>
+
+<details><summary>Double click a node to center it</summary>
+You need to click the header for this to work
+</details>
+
 <details><summary>Right-click while dragging a connection to place a reroute point</summary>
 Reroute points allow node connection noodles to follow a certain path before reaching their destination. 
 </details>
