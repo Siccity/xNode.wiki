@@ -32,13 +32,11 @@ The [CreateAssetMenu] lets you create an asset file in your Project window throu
 
 Nothing else is required for the NodeGraph to work, simply open your node graph by double-clicking on the asset. Many methods are available to overload, giving you control over appearance as well as user experience.
 
-<details><summary><i>Why can't I just access xNode from the Window menu?</i></summary>
+<details><summary>FAQ: <i>Why can't I just access xNode from the Window menu?</i></summary>
 
 > xNode is built as a framework. A plugin developer might not be interested in his plugin existing under Window>xNode, and he wouldn't be able to remove it without modifying the xNode core. If you want the shortcut you can add it yourself 
  through any editor script https://docs.unity3d.com/ScriptReference/MenuItem.html
 </details>
-
-API reference of the NodeGraph can be found <a href="NodeGraph">Here</a>
 
 ## Creating a Node
 
@@ -63,5 +61,7 @@ _Tip: Quickly create a Node script by selecting **Assets > Create > xNode > Node
 
 For all nodes with output ports, it is important to override `GetValue(NodePort port)`, as this will be called when using `GetInputValue`. The requested NodePort is passed and the returned data will be passed to the asking node. In this example we check if the fieldName of the requested node port is "b". If it is, we return the value of "a". Since there is only one output, such a check is largely unnecessary, as no other ports will ever be requested.
 
-API reference of the Node can be found <a href="Node">Here</a>
-
+## Tips
+<details><summary>Right-click while dragging a connection to place a reroute point</summary>
+Reroute points allow node connection noodles to follow a certain path before reaching their destination. 
+</details>
