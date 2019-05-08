@@ -45,12 +45,18 @@ public class SimpleNode : Node {
 ```
 
 ## Init
-Init is called in the OnEnable phase, which means it is called whenever the node is loaded.
+Init is called in the OnEnable phase, which means it is called whenever the node is loaded. This is good for initializing non-serialized values.
+
+*Bear in mind that Init might soon be deprecated, and you'll be able to use regular OnEnable instead.*
+
+## Reset
+Since nodes all derive from ScriptableObject, Unity calls Reset() on the node as soon as it is created. This comes before Awake and OnEnable. If you want to set a custom name for the node it is recommended that you do it here.
 ```csharp
-protected override void Init() {
+private void Reset() {
     name = "MyName";
 }
 ```
+
 ## Tips
 <details><summary>Customize creation menu path with [CreateNodeMenu]</summary>
 
