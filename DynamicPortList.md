@@ -1,26 +1,28 @@
 DynamicPortLists are like arrays or lists, but have one port per element.
 
-You can create them in two ways, either by setting the parameter in the Input/Output attribute `[Output(instancePortList = true)]` or through a custom node editor using the method `NodeEditorGUILayout.InstancePortList`
+![image](https://user-images.githubusercontent.com/6402525/57515102-26daf480-7312-11e9-8c13-737a0b4971b0.png)
+
+You can create them in two ways, either by setting the parameter in the Input/Output attribute `[Output(dynamicPortList = true)]` or through a custom node editor using the method `NodeEditorGUILayout.DynamicPortList`
 
 Using a list or array as backing field type, the list will assign an editable value for each port. Non-array fields will still work but won't have a backing value per port.
 
 ```csharp
 public class SimpleNode : Node {
-    [Output(instancePortList = true)] public float[] myArray;
+    [Output(dynamicPortList = true)] public float[] myArray;
 }
 ```
 
 ### Getting the ports
-Ports created by InstancePortList are named in the pattern `[fieldName][space][index]` eg. "myArray 0" for the first port. You can access them through GetPort("myArray 0").
+Ports created by DynamicPortList are named in the pattern `[fieldName][space][index]` eg. "myArray 0" for the first port. You can access them through GetPort("myArray 0").
 
-### Customize instance port lists
-You may want to customize the way the list is drawn. You can do this by modifying the list delegates after the list is created, by manually drawing the list in a custom NodeEditor with the method NodeEditorGUILayout.InstancePortList which takes an Action<ReorderableList> onCreation parameter
+### Customize dynamic port lists
+You may want to customize the way the list is drawn. You can do this by modifying the list delegates after the list is created, by manually drawing the list in a custom NodeEditor with the method NodeEditorGUILayout.DynamicPortList which takes an Action<ReorderableList> onCreation parameter
 
 ```csharp
 public class MyNodeEditor : NodeEditor {
     public override void OnBodyGUI() {
         // Draw GUI
-        NodeEditorGUILayout.InstancePortList("myFloatList", typeof(float), serializedObject, NodePort.IO.Input, Node.ConnectionType.Override, OnCreateReorderableList);
+        NodeEditorGUILayout.DynamicPortList("myFloatList", typeof(float), serializedObject, NodePort.IO.Input, Node.ConnectionType.Override, OnCreateReorderableList);
     }
 
     void OnCreateReorderableList(ReorderableList list) {
