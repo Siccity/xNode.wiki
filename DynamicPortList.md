@@ -1,4 +1,4 @@
-InstancePortLists are like arrays or lists, but have one port per element.
+DynamicPortLists are like arrays or lists, but have one port per element.
 
 You can create them in two ways, either by setting the parameter in the Input/Output attribute `[Output(instancePortList = true)]` or through a custom node editor using the method `NodeEditorGUILayout.InstancePortList`
 
