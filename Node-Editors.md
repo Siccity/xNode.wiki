@@ -41,7 +41,10 @@ public class SimpleNodeEditor : NodeEditor {
 
 ![example](https://i.imgur.com/w6l0inO.png)
 
-### Change node body text color using <a href="https://docs.unity3d.com/ScriptReference/EditorStyles.html">EditorStyles</a>
+
+## Tips
+<details><summary>Change node body text color using <a href="https://docs.unity3d.com/ScriptReference/EditorStyles.html">EditorStyles</a></summary>
+
 1) Cache EditorStyles.label, so our code doesn't interfere with other editors
 ```csharp
 private static GUIStyle editorLabelStyle;
@@ -59,8 +62,10 @@ void OnBodyGUI() {
   EditorStyles.label.normal = editorLabelStyle.normal;
 }
 ```
+</details>
 
-### Add a preview texture to your node
+<details><summary>Add a preview texture to your node</summary>
+
 Here we can utilize `base.OnBodyGUI()` to draw the default editor before adding something to it.
 ```csharp
 void OnBodyGUI() {
@@ -74,3 +79,4 @@ void OnBodyGUI() {
   EditorGUILayout.LabelField(new GUIContent(node.myTexture));
 }
 ```
+</details>
