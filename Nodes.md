@@ -87,3 +87,7 @@ For more control over node width, refer to [node editors](Node-Editors)
 <details><summary>Nodes support [ContextMenu]</summary>
 Nodes support the `[ContextMenu]` attribute. Simply add `[ContextMenu]` to a non-static method and it will show up when you right-click the node header. Select it to execute the method. You can read more about it [here](https://docs.unity3d.com/ScriptReference/ContextMenu.html)
 </details>
+
+<details><summary>Fix enum popup position with [NodeEnum]</summary>
+Due to the sometimes odd nature of GUI zoom, enum popup fields can appear offset when opened. You can use the [NodeEnum] attribute on the field as an easy fix.
+</details>
