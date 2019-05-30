@@ -3,7 +3,7 @@
 * [Nodes](Nodes)
 * [Ports](Ports)
 * [Dynamic Ports](Dynamic-Ports)
-* [DynamicPortList](DynamicPortList)
+* [DynamicPortList](Dynamic-Port-List)
 * [Node Editors](Node-Editors)
 * [Graph Editors](Graph-Editors)
 
