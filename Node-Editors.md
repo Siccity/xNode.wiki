@@ -59,3 +59,18 @@ void OnBodyGUI() {
   EditorStyles.label.normal = editorLabelStyle.normal;
 }
 ```
+
+### Add a preview texture to your node
+Here we can utilize `base.OnBodyGUI()` to draw the default editor before adding something to it.
+```csharp
+void OnBodyGUI() {
+  // Draw default editor
+  base.OnBodyGUI();
+
+  // Get your node
+  MyNode node = target as MyNode;
+
+  // Draw your texture
+  EditorGUILayout.LabelField(new GUIContent(node.myTexture));
+}
+```
