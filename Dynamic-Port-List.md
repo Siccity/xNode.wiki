@@ -1,7 +1,11 @@
-DynamicPortLists are like arrays or lists, but have one port per element.
+*Warning: Dynamic port lists are experimental. Expect bugs in the editor.*
+
+## What?
+Dynamic port lists are not a class or a type in itself. It is an editor-only convenience functionality that helps you maintain a list of [dynamic ports](Dynamic-Ports).
 
 ![image](https://user-images.githubusercontent.com/6402525/57515102-26daf480-7312-11e9-8c13-737a0b4971b0.png)
 
+## How?
 You can create them in two ways, either by setting the parameter in the Input/Output attribute `[Output(dynamicPortList = true)]` or through a custom node editor using the method `NodeEditorGUILayout.DynamicPortList`
 
 Using a list or array as backing field type, the list will assign an editable value for each port. Non-array fields will still work but won't have a backing value per port.
