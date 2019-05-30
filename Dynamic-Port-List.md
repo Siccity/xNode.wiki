@@ -1,7 +1,7 @@
 *Warning: Dynamic port lists are experimental. Expect bugs in the editor.*
 
 ## What?
-Dynamic port lists are not a class or a type in itself. It is an editor-only convenience functionality that helps you maintain a list of [dynamic ports](Dynamic-Ports).
+Dynamic port lists are not a class or a type in itself. It is an editor-only convenience functionality that helps you maintain a list of [dynamic ports](Dynamic-Ports), optionally synced with an array or list.
 
 ![image](https://user-images.githubusercontent.com/6402525/57515102-26daf480-7312-11e9-8c13-737a0b4971b0.png)
 
