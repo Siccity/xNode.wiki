@@ -75,7 +75,7 @@ void OnBodyGUI() {
 
 Here we can utilize `base.OnBodyGUI()` to draw the default editor before adding something to it.
 ```csharp
-void OnBodyGUI() {
+public override void OnBodyGUI() {
   // Draw default editor
   base.OnBodyGUI();
 
