@@ -2,6 +2,9 @@
 class NodeEditor : NodeEditorBase
 ```
 
+### What?
+Every node is drawn with a NodeEditor. Just like with [Unity's custom editors](https://docs.unity3d.com/Manual/editor-CustomEditors.html), you can override a lot of the functionality that draws the nodes, for example inlining ports, changing colors, adding texture previews and much more.
+
 ### Custom Node Editor
 Creating custom node editors is very similar to creating custom inspectors for other classes.
 
