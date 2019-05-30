@@ -13,6 +13,8 @@ Node editors inherit from `NodeEditor` and have a `[CustomNodeEditor(System.Type
 Editor scripts also need to be in an [editor folder](https://docs.unity3d.com/Manual/SpecialFolders.html) and won't be included in build.
 
 ```csharp
+// SimpleNode.cs
+
 public class SimpleNode : Node{
     public int a;
     public int b;
@@ -25,6 +27,8 @@ public class SimpleNode : Node{
 ```
 
 ```csharp
+// Editor/SimpleNodeEditor.cs
+
 [CustomNodeEditor(typeof(SimpleNode))]
 public class SimpleNodeEditor : NodeEditor {
     public override void OnBodyGUI() {
