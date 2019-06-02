@@ -17,6 +17,7 @@ For API I recommend looking through the [source code](https://github.com/Siccity
 * [Call of Saregnar](https://www.patreon.com/posts/dialogue-editor-17264388)
 * [SUPERHOT: MIND CONTROL DELETE](https://steamcommunity.com/games/690040/announcements/detail/2738622771826910676)
 * [Twilight Punkster](https://twitter.com/twpunkster/status/946941983293132801)
+* [Pine](https://www.kickstarter.com/projects/twirlbound/pine-an-action-adventure-game-that-adapts-to-you/posts/2257404)
 
 ### xNode in plugins
 * [CyanCode/Procedural Terrain Generator](https://github.com/CyanCode/Procedural-Terrain-Generator)
