@@ -1,8 +1,10 @@
 ```csharp
 class NodeGraph : NodeEditorBase
 ```
+## What?
+Every [graph](Graphs) is drawn with a GraphEditor. Just like with [Unity's custom editors](https://docs.unity3d.com/Manual/editor-CustomEditors.html), you can override a lot of the functionality that draws the graph.
 
-### Example
+## Example
 ```csharp
 [CustomNodeGraphEditor(typeof(MyGraph))]
 public class MyGraphEditor : NodeGraphEditor {
