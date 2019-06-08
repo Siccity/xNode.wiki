@@ -20,8 +20,9 @@ public class SimpleNode : Node {
 Ports created by DynamicPortList are named in the pattern `[fieldName][space][index]` eg. "myArray 0" for the first port. You can access them through GetPort("myArray 0").
 
 ## Tips
-<details><summary>Customize dynamic port lists</summary>
-You may want to customize the way the list is drawn. You can do this by modifying the list delegates after the list is created, by manually drawing the list in a custom NodeEditor with the method NodeEditorGUILayout.DynamicPortList which takes an Action<ReorderableList> onCreation parameter
+<details><summary>Customize dynamic port list</summary>
+You may want to customize the way the list is drawn, either for visual or functional purpose. You can do this by modifying the list delegates after the list is created, by manually drawing the list in a custom NodeEditor with the method NodeEditorGUILayout.DynamicPortList which takes an Action<ReorderableList> onCreation parameter.
+More info on ReorderableLists <a href="https://sites.google.com/site/tuxnots/gamming/unity3d/unitymakeyourlistsfunctionalwithreorderablelist">here</a>
 
 ```csharp
 public class MyNodeEditor : NodeEditor {
