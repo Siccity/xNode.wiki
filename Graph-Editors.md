@@ -20,12 +20,27 @@ public override void OnGUI() {
     NodeEditorWindow.current.Repaint();
 }
 ```
+## Tips
+<details><summary>Filter which nodes are shown in creation menu</summary>
+GetNodeMenuName override lets you specify the path of a specified node, but it also lets you hide it by returning null. To filter all but a specific base class you can use this snippet.
 
-### Store preferences specific to your node graph or project
+```csharp
+public override string GetNodeMenuName(Node node) {
+    if (node is MyBaseNode)) {
+        return base.GetNodeMenuName(node);
+    } else return null;
+}
+```
+</details>
+
+<details><summary>Store preferences specific to your node graph or project</summary>
+
 1) Add a unique EditorPrefs key to the attribute
+
 ```csharp
 [CustomNodeGraphEditor(typeof(MyGraph), "MyGraph.Settings")]
 ```
+
 2) Override GetDefaultPreferences(); to set default preferences
 ```csharp
 public override NodeEditorPreferences.Settings GetDefaultPreferences() {
@@ -39,15 +54,5 @@ public override NodeEditorPreferences.Settings GetDefaultPreferences() {
     };
 }
 ```
-## Tips
-<details><summary>Filter which nodes are shown in creation menu</summary>
-GetNodeMenuName override lets you specify the path of a specified node, but it also lets you hide it by returning null. To filter all but a specific base class you can use this snippet.
 
-```csharp
-public override string GetNodeMenuName(Node node) {
-    if (node is MyBaseNode)) {
-        return base.GetNodeMenuName(node);
-    } else return null;
-}
-```
-</summary>
+</details>
