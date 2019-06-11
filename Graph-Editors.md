@@ -12,14 +12,6 @@ public class MyGraphEditor : NodeGraphEditor {
 }
 ```
 
-### Repaint each frame
-Sometimes you may want your nodes to repaint every frame. This is achievable though spamming 'repaint me' in OnGUI. Don't worry, it won't freeze :)
-```csharp
-public override void OnGUI() {
-    // Keep repainting the GUI of the active NodeEditorWindow
-    NodeEditorWindow.current.Repaint();
-}
-```
 ## Tips
 <details><summary>Filter which nodes are shown in creation menu</summary>
 GetNodeMenuName override lets you specify the path of a specified node, but it also lets you hide it by returning null. To filter all but a specific base class you can use this snippet.
@@ -52,6 +44,18 @@ public override NodeEditorPreferences.Settings GetDefaultPreferences() {
             { typeof(MyType).PrettyName(), new Color(1,0.5f,0.6f) }
         }
     };
+}
+```
+
+</details>
+
+<details><summary>Repaint each frame</summary>
+
+Sometimes you may want your nodes to repaint every frame. This is achievable though spamming 'repaint me' in OnGUI. Don't worry, it won't freeze :)
+```csharp
+public override void OnGUI() {
+    // Keep repainting the GUI of the active NodeEditorWindow
+    NodeEditorWindow.current.Repaint();
 }
 ```
 
