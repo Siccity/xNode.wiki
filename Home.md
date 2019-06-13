@@ -19,8 +19,12 @@ For API I recommend looking through the [source code](https://github.com/Siccity
 * [Twilight Punkster](https://twitter.com/twpunkster/status/946941983293132801)
 * [Pine](https://www.kickstarter.com/projects/twirlbound/pine-an-action-adventure-game-that-adapts-to-you/posts/2257404)
 
-### xNode in plugins
+### xNode in plugins & other projects
 * [CyanCode/Procedural Terrain Generator](https://github.com/CyanCode/Procedural-Terrain-Generator)
+* [Siccity/Graphmesh](https://github.com/Siccity/Graphmesh "Go to github page")
+* [Siccity/Dialogue](https://github.com/Siccity/Dialogue "Go to github page")
+* [jlreymendez/qAI](https://github.com/jlreymendez/qAI "Go to github page")
+* [FBast/xNodeUtilityAI](https://github.com/FBast/xNodeUtilityAI/wiki "Go to github page")
 
 ### User snippets
 * [Link](https://github.com/Siccity/xNode/issues?utf8=%E2%9C%93&q=label%3A%22user+snippet%22+)
