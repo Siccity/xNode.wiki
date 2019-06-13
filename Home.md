@@ -29,6 +29,8 @@ For API I recommend looking through the [source code](https://github.com/Siccity
 ### User snippets
 * [Link](https://github.com/Siccity/xNode/issues?utf8=%E2%9C%93&q=label%3A%22user+snippet%22+)
 
+*Feel free to submit your own user snippets [here](https://github.com/Siccity/xNode/issues/new?title=Snippet:%20 "New issue")*
+
 ### What users say about xNode
 > I just downloaded xNode. Only spent like 20 minutes on it, and I already have something I think I will replace Adventure Creator's node scripting editor with, for our next project.
 >
