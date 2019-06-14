@@ -5,6 +5,8 @@ class NodePort
 ## What?
 A dynamic port (also known as an instance port) is a special kind of [port](Ports). They are used for the same things as a static port, but the difference is they can be added and removed from a node freely during edit- and run-time.
 
+Since dynamic ports aren't tied to a serializable field, you may need to do so through a [node editor](Node-Editors).
+
 ## Why?
 The reasons for using dynamic ports may vary. 
 You might want to show a port which has the type of a class Unity doesn't serialize. Dynamic ports can be of any type.
@@ -28,6 +30,8 @@ void RemoveInstancePorts(Node node) {
  node.RemoveInstancePort("myDynamicOutput");
 }
 ```
+
+As with normal ports, dynamic ports can be drawn on the node through a node editor using the method `~NodeEditorGUILayout.DrawPort(myDynamicPort);`
 
 ## Technically...
 They are stored in the same array as static ports. The only thing that sets the two apart is a bool.
