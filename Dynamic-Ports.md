@@ -31,7 +31,10 @@ void RemoveInstancePorts(Node node) {
 }
 ```
 
-As with normal ports, dynamic ports can be drawn on the node through a node editor using the method `~NodeEditorGUILayout.DrawPort(myDynamicPort);`
+As with normal ports, dynamic ports can be drawn on the node through a node editor using the method 
+```csharp
+NodeEditorGUILayout.DrawPort(myDynamicPort);
+```
 
 ## Technically...
 They are stored in the same array as static ports. The only thing that sets the two apart is a bool.
