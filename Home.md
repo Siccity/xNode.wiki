@@ -25,6 +25,7 @@ For API I recommend looking through the [source code](https://github.com/Siccity
 * [Siccity/Dialogue](https://github.com/Siccity/Dialogue "Go to github page")
 * [jlreymendez/qAI](https://github.com/jlreymendez/qAI "Go to github page")
 * [FBast/xNodeUtilityAI](https://github.com/FBast/xNodeUtilityAI/wiki "Go to github page")
+* [exAntares/xNode-MonoNodes](https://github.com/exAntares/xNode/tree/feature/MonoNodes)
 
 ### User snippets
 * [Link](https://github.com/Siccity/xNode/issues?utf8=%E2%9C%93&q=label%3A%22user+snippet%22+)
