@@ -6,3 +6,5 @@ A [resourceful contributor](https://github.com/taylank) submitted this [user gui
 Official support is planned for future release.
 ### How do i reference scene objects?
 xNode graphs are stored in ScriptableObjects, and since these do not exist in the scene, they can't reference scene objects. To work around this, you can pass gameobjects into the graph as you call it, or implement some ID lookup system.
+### Node grouping?
+Node grouping has been attempted a few times but never in a fully satisfactory manner. It remains on the to-do list.
