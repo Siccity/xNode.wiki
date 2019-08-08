@@ -11,16 +11,15 @@ Ports can be added by adding either an [Input] or an [Output] attribute to seria
 You might want to dynamically add and remove ports. Read more about [dynamic ports](Dynamic-Ports).
 
 Typical usage of ports include (in a node class):
-```cs
-// Returns the value of the output connected to the port myInput. 
-// If there are more than one connections it will return the first. 
-// If there are no connections it will default to the value of myInput.
-GetInputPort("myInput").GetInputValue(myInput);
-```
+
 ```cs
 // Get the connected node.
 NodePort otherPort = GetOutputPort("myOutput").Connection
 if (otherPort != null) {
-  myNode nextNode = otherPort.node as MyNode;
+  MyNode nextNode = otherPort.node as MyNode;
 }
+```
+```cs
+// Get the sum of all number inputs added together
+return GetInputPort("myInput").GetInputSum(myInput);
 ```
