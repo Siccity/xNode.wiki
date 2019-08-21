@@ -40,6 +40,9 @@ public class SimpleNode : Node {
             // Return input value + 1
             return GetInputValue<float>("value", this.value) + 1;
         }
+        // Hopefully this won't ever happen, but we need to return something
+        // in the odd case that the port isn't "result"
+        else return null;
     }
 }
 ```
