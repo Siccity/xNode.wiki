@@ -20,6 +20,7 @@ For API I recommend looking through the [source code](https://github.com/Siccity
 * [Pine](https://www.kickstarter.com/projects/twirlbound/pine-an-action-adventure-game-that-adapts-to-you/posts/2257404)
 
 ### xNode in plugins & other projects
+* [(Asset Store) Coral - Node based Project Manager](https://assetstore.unity.com/packages/tools/utilities/coral-node-based-project-manager-144434)
 * [CyanCode/Procedural Terrain Generator](https://github.com/CyanCode/Procedural-Terrain-Generator)
 * [Siccity/Graphmesh](https://github.com/Siccity/Graphmesh "Go to github page")
 * [Siccity/Dialogue](https://github.com/Siccity/Dialogue "Go to github page")
