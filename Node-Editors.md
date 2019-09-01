@@ -21,6 +21,10 @@ public class SimpleNode : Node{
     [Output] public int sum;
 
     public override object GetValue(NodePort port) {
+        return GetSum();
+    }
+
+    public float GetSum() {
         return a + b;
     }
 }
@@ -31,13 +35,17 @@ public class SimpleNode : Node{
 
 [CustomNodeEditor(typeof(SimpleNode))]
 public class SimpleNodeEditor : NodeEditor {
+    private SimpleNode simpleNode;
+
     public override void OnBodyGUI() {
+        if (simpleNode == null) simpleNode = node as SimpleNode;
+
         // Update serialized object's representation
         serializedObject.Update();
 
         NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("a"));
         NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("b"));
-        UnityEditor.EditorGUILayout.LabelField("The value is "+target.GetValue(null));
+        UnityEditor.EditorGUILayout.LabelField("The value is " + simpleNode.Sum());
         NodeEditorGUILayout.PropertyField(serializedObject.FindProperty("sum"));
 
         // Apply property modifications
