@@ -3,6 +3,8 @@ This wiki, although under heavy development, will serve as documentation for the
 
 For API I recommend looking through the [source code](https://github.com/Siccity/xNode/tree/master/Scripts), or exploring classes through IntelliSense, as most code is thoroughly commented.  API will not be documented on the wiki, for reasons explained [here](API).
 
+If you are a new xNode user, head to [Getting Started](Getting-Started).
+
 ### Quick overview
 * xNode *is* a framework for node-based behaviour trees
 * xNode is *not* a visual scripting tool
