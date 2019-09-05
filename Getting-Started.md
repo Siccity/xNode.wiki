@@ -5,7 +5,7 @@ What you do with these nodes, their connections, and whatnot, is up to your impl
 
 Both graphs and nodes derive from ScriptableObject, allowing them to exist as assets inside your Project folder.
 
-If you are looking for examples, i recommend you start with the [examples branch](https://github.com/Siccity/xNode/tree/examples) or this [list of opensource xNode plugins](https://github.com/Siccity/xNode/wiki#xnode-in-plugins--other-projects).
+If you are looking for examples, I recommend you start with the [examples branch](https://github.com/Siccity/xNode/tree/examples) or this [list of opensource xNode plugins](https://github.com/Siccity/xNode/wiki#xnode-in-plugins--other-projects).
 
 ## Core concepts
 
