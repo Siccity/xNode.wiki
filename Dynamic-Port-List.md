@@ -31,7 +31,13 @@ More info on ReorderableLists <a href="https://sites.google.com/site/tuxnots/gam
 public class MyNodeEditor : NodeEditor {
     public override void OnBodyGUI() {
         // Draw GUI
-        NodeEditorGUILayout.DynamicPortList("myFloatList", typeof(float), serializedObject, NodePort.IO.Input, Node.ConnectionType.Override, OnCreateReorderableList);
+        NodeEditorGUILayout.DynamicPortList(
+            "myFloatList", // field name
+            typeof(float), // field type
+            serializedObject, // serializable object
+            NodePort.IO.Input, // new port i/o
+            Node.ConnectionType.Override, // new port connection type
+            OnCreateReorderableList); // onCreate override. This is where the magic happens.
     }
 
     void OnCreateReorderableList(ReorderableList list) {
