@@ -23,6 +23,8 @@ Ports created by DynamicPortList are named in the pattern `[fieldName][space][in
 <details><summary>Customize dynamic port list</summary>
 You may want to customize the way the list is drawn, either for visual or functional purpose. You can do this by modifying the list delegates after the list is created, by manually drawing the list in a custom NodeEditor with the method NodeEditorGUILayout.DynamicPortList which takes an Action<ReorderableList> onCreation parameter.
 
+A good starting point is to copy the delegate you want to override from the method in `NodeEditorGUILayout.CreateReorderableList`, paste it in your `onCreate` override, and make your modifications.
+
 More info on ReorderableLists <a href="https://sites.google.com/site/tuxnots/gamming/unity3d/unitymakeyourlistsfunctionalwithreorderablelist">here</a>
 
 ```csharp
