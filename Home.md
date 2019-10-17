@@ -1,5 +1,4 @@
 Welcome to the xNode wiki!
-This wiki, although under heavy development, will serve as documentation for the plugin.
 
 If you are a new xNode user, head over to [getting started](Getting-Started).
 
