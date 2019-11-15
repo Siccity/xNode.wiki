@@ -8,7 +8,7 @@ Every [node](Nodes) is drawn with a NodeEditor. Just like with [Unity's custom e
 ## How?
 Creating custom node editors is very similar to creating custom inspectors for other classes.
 
-Node editors inherit from `NodeEditor` and have a `[CustomNodeEditor(System.Type type)]` attribute.
+Node editors inherit from `NodeEditor` and have a `[CustomNodeEditor(System.Type type)]` attribute. They can not be abstract.
 
 Editor scripts also need to be in an [editor folder](https://docs.unity3d.com/Manual/SpecialFolders.html) and won't be included in build.
 
