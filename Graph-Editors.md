@@ -4,8 +4,12 @@ class NodeGraph : NodeEditorBase
 ## What?
 Every [graph](Graphs) is drawn with a GraphEditor. Just like with [Unity's custom editors](https://docs.unity3d.com/Manual/editor-CustomEditors.html), you can override a lot of the functionality that draws the graph.
 
-## Example
-Like regular editor scripts, node graph editors scripts must be placed in an Editor folder, and their class cannot be abstract.
+## How?
+Creating custom node graph editors is very similar to creating custom inspectors for other classes.
+
+Node graph editors inherit from `NodeGraphEditor` and have a `[CustomNodeGraphEditor(System.Type type)]` attribute. They can not be abstract.
+
+Editor scripts also need to be in an [editor folder](https://docs.unity3d.com/Manual/SpecialFolders.html) and won't be included in build.
 ```csharp
 [CustomNodeGraphEditor(typeof(MyGraph))]
 public class MyGraphEditor : NodeGraphEditor {
