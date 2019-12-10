@@ -24,7 +24,8 @@ if (otherPort != null) {
 return GetInputPort("myInput").GetInputSum(myInput);
 ```
 
-Port attributes also support a number of parameters
+## Parameters
+Port attributes also support a number of parameters:
 * **backingValue** - When to show the backing field value.
 * **connectionType** - How many connections to allow for this port
 * **dynamicPortList** - If true, will display a port per list item instead of one port for the entire list
