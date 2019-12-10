@@ -23,3 +23,9 @@ if (otherPort != null) {
 // Get the sum of all number inputs added together
 return GetInputPort("myInput").GetInputSum(myInput);
 ```
+
+Port attributes also support a number of parameters
+* **backingValue** - When to show the backing field value.
+* **connectionType** - How many connections to allow for this port
+* **dynamicPortList** - If true, will display a port per list item instead of one port for the entire list
+* **typeConstraint** - Limit which value types you can connect to this port
