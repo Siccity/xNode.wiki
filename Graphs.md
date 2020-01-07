@@ -26,7 +26,7 @@ public class SimpleGraph : NodeGraph {
 
   public RootNode GetRootNode() {
     for (int i = 0; i < nodes.Count; i++) {
-      if (nodes[i] as NewNode) return nodes[i] as NewNode;
+      if (nodes[i] is NewNode) return nodes[i] as NewNode;
     }
     return null;
   }
