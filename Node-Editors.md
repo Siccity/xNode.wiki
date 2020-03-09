@@ -56,6 +56,7 @@ public class SimpleNodeEditor : NodeEditor {
 
 ![example](https://i.imgur.com/w6l0inO.png)
 
+*Note: Some features, like adding dynamic ports, should happen outside the serializedObject.Update/Apply methods.*
 
 ## Tips
 <details><summary>Change node body text color using <a href="https://docs.unity3d.com/ScriptReference/EditorStyles.html">EditorStyles</a></summary>
