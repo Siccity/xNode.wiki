@@ -1,12 +1,13 @@
 * [Getting started](Getting-Started)
   * [FAQ](FAQ)
 * [Graphs](Graphs)
+  * [Scene Graphs](Scene-Graphs)
+  * [Graph Editors](Graph-Editors)
 * [Nodes](Nodes)
-* [Ports](Ports)
-* [Dynamic Ports](Dynamic-Ports)
-* [Dynamic Port List](Dynamic-Port-List)
-* [Graph Editors](Graph-Editors)
-* [Node Editors](Node-Editors)
+  * [Ports](Ports)
+  * [Dynamic Ports](Dynamic-Ports)
+  * [Dynamic Port List](Dynamic-Port-List)
+  * [Node Editors](Node-Editors)
 
 <details><summary>Old documentation</summary>
 
