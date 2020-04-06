@@ -11,11 +11,13 @@ You can customize the look of your graphs through a [graph editor](Graph-Editors
 Your graph should act as the topmost entry point for your nodes. Depending on your needs, you can implement methods such as GetFirstNode, GetRootNode, GetResult, UpdateAI etc. inside your graph. It can also be used to contain variables that all your nodes rely on, perhaps a *currentNode* field for a state machine.
 
 ## How?
-Graph classes are extremely simple. All they have to do is derive from `NodeGraph`. Ideally you also add the `[CreateAssetMenu]` attribute so that you are able to create the graph through the native asset creation menu in Unity.
+Graph classes are extremely simple. All they have to do is derive from `NodeGraph`. Ideally you also add the `[CreateAssetMenu]` attribute so that you are able to create the graph asset through the native asset creation menu in Unity.
 ```csharp
 [CreateAssetMenu]
 public class SimpleGraph : NodeGraph { }
 ```
+*Graph assets cannot reference scene objects. To reference scene objects, take a look at [scene graphs](Scene-Graphs).*
+
 In this class you can define you own entry points to the graph. For example a method `StartGraph()` that loops through all nodes and calls `Trigger()` on those of a certain type.
 
 Nodes are accessible through the `nodes` variable, and looping through it is your main entrance point to your graph.
