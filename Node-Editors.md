@@ -38,7 +38,7 @@ public class SimpleNodeEditor : NodeEditor {
     private SimpleNode simpleNode;
 
     public override void OnBodyGUI() {
-        if (simpleNode == null) simpleNode = node as SimpleNode;
+        if (simpleNode == null) simpleNode = target as SimpleNode;
 
         // Update serialized object's representation
         serializedObject.Update();
