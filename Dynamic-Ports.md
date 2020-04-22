@@ -20,14 +20,14 @@ For the most common uses you might want to do it through a NodeEditor script.
 
 The API should look something like this:
 ```csharp
-void AddInstancePorts(Node node) {  
- node.AddInstanceInput(typeof(string), fieldName: "myDynamicInput");   
- node.AddInstanceOutput(typeof(int), fieldName: "myDynamicOutput");
+void AddDynamicPorts(Node node) {  
+ node.AddDynamicInput(typeof(string), fieldName: "myDynamicInput");   
+ node.AddDynamicOutput(typeof(int), fieldName: "myDynamicOutput");
 }
 
-void RemoveInstancePorts(Node node) {  
- node.RemoveInstancePort("myDynamicInput");   
- node.RemoveInstancePort("myDynamicOutput");
+void RemoveDynamicPorts(Node node) {  
+ node.RemoveDynamicPort("myDynamicInput");   
+ node.RemovDynamicPort("myDynamicOutput");
 }
 ```
 
