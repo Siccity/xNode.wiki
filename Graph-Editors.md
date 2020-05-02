@@ -23,7 +23,7 @@ GetNodeMenuName override lets you specify the path of a specified node type, but
 
 ```csharp
 public override string GetNodeMenuName(Type type) {
-    if ((typeof(MyBaseNode)).IsAssignableFrom(type)) {
+    if (typeof(MyBaseNode).IsAssignableFrom(type)) {
         return base.GetNodeMenuName(type);
     } else return null;
 }
