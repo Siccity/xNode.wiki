@@ -19,12 +19,12 @@ public class MyGraphEditor : NodeGraphEditor {
 
 ## Tips
 <details><summary>Filter which nodes are shown in creation menu</summary>
-GetNodeMenuName override lets you specify the path of a specified node, but it also lets you hide it by returning null. To filter all but a specific base class you can use this snippet.
+GetNodeMenuName override lets you specify the path of a specified node type, but it also lets you hide it by returning null. To filter all but nodes deriving from a specific base class you can use this snippet.
 
 ```csharp
-public override string GetNodeMenuName(Node node) {
-    if (node is MyBaseNode)) {
-        return base.GetNodeMenuName(node);
+public override string GetNodeMenuName(Type type) {
+    if ((typeof(MyBaseNode)).IsAssignableFrom(type)) {
+        return base.GetNodeMenuName(type);
     } else return null;
 }
 ```
