@@ -23,7 +23,7 @@ For certain [reasons](API), I have chosen not to maintain an API documentation o
 ### xNode in plugins & other projects
 * [(Asset Store) SIMITR0/Planetary Terrain](https://assetstore.unity.com/packages/tools/terrain/planetary-terrain-101118)
 * [(Asset Store) PRIOXIS DESIGNS/Coral - Node based Project Manager](https://assetstore.unity.com/packages/tools/utilities/coral-node-based-project-manager-144434)
-* [(GitHub)  stefnotch/xnode-graph-formatter](https://github.com/stefnotch/xnode-graph-formatter)
+* [(GitHub)  stefnotch/xNode graph formatter](https://github.com/stefnotch/xnode-graph-formatter)
 * [(GitHub) CyanCode/Procedural Terrain Generator](https://github.com/CyanCode/Procedural-Terrain-Generator)
 * [(GitHub) Siccity/Graphmesh](https://github.com/Siccity/Graphmesh "Go to github page")
 * [(GitHub) Siccity/Dialogue](https://github.com/Siccity/Dialogue "Go to github page")
