@@ -14,6 +14,7 @@ For certain [reasons](API), I have chosen not to maintain an API documentation o
 * `NodeGraphEditor.cs` is a base class which all custom graph editors must derive from.
 
 ### xNode in games
+* [Tormented Souls](https://steamcommunity.com/app/1367590/)
 * [Alder's Blood](https://www.indiedb.com/games/alders-blood/news/evens-and-dialogs-in-alders-blood)
 * [Call of Saregnar](https://www.patreon.com/posts/dialogue-editor-17264388)
 * [SUPERHOT: MIND CONTROL DELETE](https://steamcommunity.com/games/690040/announcements/detail/2738622771826910676)
